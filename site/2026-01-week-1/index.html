@@ -1428,8 +1428,11 @@ if (VICE) { const ld = (src, cb) => { const el = document.createElement('script'
 if (E.song && E.song.youtube) { const ph = document.getElementById('phone'), w = document.createElement('div'); w.id = 'song'; w.innerHTML = `<div class="yt" data-loop="1" data-id="${esc(E.song.youtube)}" data-start="${parseInt(E.song.start || 0)}" data-thumb="https://i.ytimg.com/vi/${esc(E.song.youtube)}/mqdefault.jpg"></div><button aria-label="Stop the music">✕</button>`; ph.appendChild(w);
   const y = w.querySelector('.yt'), setBtn = on => document.querySelectorAll('.sndbtn').forEach(b => b.textContent = on ? '🔊 Sound on' : '🔊 Turn sound on');
   const songSet = on => { w.classList.toggle('on', on); if (on) playYt(y); else stopYt(y); setBtn(on); };
-  S.addEventListener('click', e => { if (e.target.closest('[data-act="snd"]')) { e.stopPropagation(); songSet(!w.classList.contains('on')); } }, true);
-  w.querySelector('button').addEventListener('click', e => { e.stopPropagation(); songSet(false); }); }
+  // starts on the first tap anywhere; stays off once someone turns it off
+  let want = true, autoAt = 0; const auto = e => { if (!want || w.classList.contains('on') || (e.target.closest && e.target.closest('#song'))) return; autoAt = Date.now(); songSet(true); };
+  ['touchend', 'click', 'keydown'].forEach(ev => document.addEventListener(ev, auto, true));
+  S.addEventListener('click', e => { if (e.target.closest('[data-act="snd"]')) { e.stopPropagation(); if (Date.now() - autoAt < 700) return; want = !w.classList.contains('on'); songSet(want); } }, true);
+  w.querySelector('button').addEventListener('click', e => { e.stopPropagation(); want = false; songSet(false); }); }
 if (CYBER || VICE) { const mb = document.createElement('button'); mb.id = 'mus'; mb.setAttribute('aria-label', 'Music'); mb.innerHTML = '<i><b></b><b></b><b></b></i>'; document.getElementById('phone').appendChild(mb);
   // music is on by default: browsers need one tap first, so it starts on the first touch anywhere and keeps going
   ['touchstart', 'touchmove'].forEach(ev => document.addEventListener(ev, () => { if (MUS.pump) MUS.pump(); }, {passive: true, capture: true}));
