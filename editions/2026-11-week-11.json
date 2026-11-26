@@ -1,0 +1,173 @@
+{
+  "id": "2026-11-week-11",
+  "season": "2026",
+  "week": 11,
+  "title": "Week 11",
+  "subtitle": "Power Rankings",
+  "date": "Nov 26, 2026",
+  "theme": "thanks",
+  "coverTitle": "Gator Tails Thanksgiving",
+  "coverSub": "Week 11 Power Rankings",
+  "kicker": "What everybody is thankful for",
+  "ogDesc": "Gator Tails Thanksgiving. Week 11 power rankings: what every team should be thankful for.",
+  "rain": [
+    "🍂",
+    "🍁",
+    "🦃",
+    "🥧"
+  ],
+  "benchSlide": true,
+  "benchHeadline": "Left in the fridge",
+  "memo": {
+    "yearLabel": "Dean of the Year",
+    "yearText": "",
+    "yearTracker": [
+      {
+        "rank": 1,
+        "name": "Jahmyr Gibbs",
+        "yds": 1098
+      },
+      {
+        "rank": 2,
+        "name": "James Cook III",
+        "yds": 1060
+      },
+      {
+        "rank": 3,
+        "name": "Bijan Robinson",
+        "yds": 951,
+        "me": true
+      },
+      {
+        "rank": 4,
+        "name": "Bucky Irving",
+        "yds": 893
+      }
+    ]
+  },
+  "topScorerLabel": "BIG PENIS! $50",
+  "rankings": [
+    {
+      "rank": 10,
+      "team": 10,
+      "thanks": {
+        "char": "dean",
+        "emoji": "⏳",
+        "for": "3 weeks left",
+        "line": "0-11. At least it ends soon."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 9,
+      "team": 3,
+      "thanks": {
+        "char": "ian",
+        "emoji": "🫡",
+        "for": "Dean",
+        "line": "Somebody has to be 10th. It is not you."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 8,
+      "team": 8,
+      "thanks": {
+        "char": "sham",
+        "emoji": "🎟️",
+        "for": "6 playoff spots",
+        "line": "5-6 and still alive."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 7,
+      "team": 7,
+      "thanks": {
+        "char": "jackson",
+        "emoji": "⭐",
+        "for": "CeeDee Lamb",
+        "line": "250.2 points from him. 4th most points in the league and you are 4-7."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 6,
+      "team": 4,
+      "thanks": {
+        "char": "nicky",
+        "emoji": "🔥",
+        "for": "That win streak",
+        "line": "Started 0-3. Then won six straight."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 5,
+      "team": 5,
+      "thanks": {
+        "char": "nick",
+        "emoji": "🎲",
+        "for": "Luck",
+        "line": "6-5 with the 9th most points. Only Dean has scored less."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 4,
+      "team": 6,
+      "thanks": {
+        "char": "reece",
+        "emoji": "🍀",
+        "for": "Close games",
+        "line": "5-0 in games decided by less than 10. 8-3 with the 7th most points."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 3,
+      "team": 11,
+      "thanks": {
+        "char": "ryan",
+        "emoji": "💵",
+        "for": "$100",
+        "line": "Two high scores this year. 3rd most points. Still only 6-5."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 2,
+      "team": 2,
+      "thanks": {
+        "char": "daniel",
+        "emoji": "🙌",
+        "for": "JSN",
+        "line": "262.6 points from him. Most points in the league by 69."
+      },
+      "takeaway": "",
+      "media": []
+    },
+    {
+      "rank": 1,
+      "team": 1,
+      "thanks": {
+        "char": "tony",
+        "emoji": "🐯",
+        "for": "Joe Burrow",
+        "line": "323.4 points from him. 8-3 and four $50s."
+      },
+      "takeaway": "",
+      "media": []
+    }
+  ],
+  "outro": "Week 12 rankings drop Tuesday. Happy Thanksgiving.",
+  "playoffPreview": true
+}

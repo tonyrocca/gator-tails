@@ -15,10 +15,10 @@
    },
    "draftSlot": 10,
    "record": {
-    "w": 7,
+    "w": 8,
     "l": 3,
-    "pf": 1586.6,
-    "pa": 1344.8
+    "pf": 1741.3,
+    "pa": 1484.0
    },
    "weekly": [
     {
@@ -90,63 +90,70 @@
      "opp": 5,
      "oppPts": 109.0,
      "win": true
+    },
+    {
+     "wk": 11,
+     "pts": 154.7,
+     "opp": 7,
+     "oppPts": 139.2,
+     "win": true
     }
    ],
    "trans": {
-    "acquisitions": 13,
+    "acquisitions": 14,
     "drops": 13,
     "trades": 0,
-    "moveToActive": 29
+    "moveToActive": 32
    },
-   "startPts": 1247.8,
-   "benchPts": 518.1,
-   "lastYearStarterPts": 1713.0,
-   "valueTotal": -17.2,
+   "startPts": 1074.8,
+   "benchPts": 463.8,
+   "lastYearStarterPts": 1828.2,
+   "valueTotal": -28.0,
    "starters": {
     "QB": {
      "name": "C.J. Stroud",
      "pos": "QB",
-     "proj": 207.0
+     "proj": 179.6
     },
     "RB1": {
      "name": "James Cook III",
      "pos": "RB",
-     "proj": 152.7
+     "proj": 121.1
     },
     "RB2": {
      "name": "Jonah Coleman",
      "pos": "RB",
-     "proj": 135.8
+     "proj": 113.8
     },
     "WR1": {
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "proj": 148.3
+     "proj": 147.8
     },
     "WR2": {
      "name": "Nico Collins",
      "pos": "WR",
-     "proj": 124.5
+     "proj": 103.0
     },
     "TE": {
      "name": "Isaiah Likely",
      "pos": "TE",
-     "proj": 103.7
+     "proj": 84.1
     },
     "OP": {
      "name": "Patrick Mahomes",
      "pos": "QB",
-     "proj": 194.3
+     "proj": 173.2
     },
     "FLEX": {
-     "name": "Luther Burden III",
-     "pos": "WR",
-     "proj": 115.7
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "proj": 95.8
     },
     "K": {
      "name": "Spencer Shrader",
      "pos": "K",
-     "proj": 65.8
+     "proj": 56.4
     }
    },
    "steals": [
@@ -155,27 +162,27 @@
      "pos": "TE",
      "pick": 111,
      "round": 12,
-     "adp": 63.9,
-     "value": 47.1,
-     "proj": 103.7
+     "adp": 62.8,
+     "value": 48.2,
+     "proj": 84.1
     },
     {
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "pick": 10,
      "round": 1,
-     "adp": 4.7,
-     "value": 5.3,
-     "proj": 148.3
+     "adp": 4.8,
+     "value": 5.2,
+     "proj": 147.8
     },
     {
      "name": "James Cook III",
      "pos": "RB",
      "pick": 11,
      "round": 2,
-     "adp": 11.7,
-     "value": -0.7,
-     "proj": 152.7
+     "adp": 11.4,
+     "value": -0.4,
+     "proj": 121.1
     }
    ],
    "reaches": [
@@ -184,38 +191,40 @@
      "pos": "WR",
      "pick": 110,
      "round": 11,
-     "adp": 140.2,
-     "value": -30.2,
-     "proj": 84.4
+     "adp": 147.3,
+     "value": -37.3,
+     "proj": 68.3
     },
     {
      "name": "Tucker Kraft",
      "pos": "TE",
      "pick": 90,
      "round": 9,
-     "adp": 106.2,
-     "value": -16.2,
-     "proj": 68.2
+     "adp": 111.9,
+     "value": -21.9,
+     "proj": 67.2
     },
     {
      "name": "Jameson Williams",
      "pos": "WR",
      "pick": 70,
      "round": 7,
-     "adp": 81.3,
-     "value": -11.3,
-     "proj": 95.8
+     "adp": 84.3,
+     "value": -14.3,
+     "proj": 86.8
     }
    ],
    "posCounts": {
-    "WR": 6,
+    "WR": 7,
     "RB": 4,
     "QB": 3,
     "TE": 2,
     "K": 1
    },
    "questionable": [
-    "Jordan Addison"
+    "Jaxon Smith-Njigba",
+    "Jordan Addison",
+    "Isaiah Likely"
    ],
    "rookies": [
     "Jonah Coleman",
@@ -224,19 +233,19 @@
    "qbs": [
     {
      "name": "C.J. Stroud",
-     "proj": 207.0,
+     "proj": 179.6,
      "last": 254.9,
      "round": 15
     },
     {
      "name": "Patrick Mahomes",
-     "proj": 194.3,
+     "proj": 173.2,
      "last": 336.2,
      "round": 6
     },
     {
      "name": "Jared Goff",
-     "proj": 169.2,
+     "proj": 153.2,
      "last": 376.5,
      "round": 5
     }
@@ -278,25 +287,25 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "proj": 148.3,
+     "proj": 147.8,
      "last": 357.9,
-     "adp": 4.7,
+     "adp": 4.8,
      "pick": 10,
      "round": 1,
-     "value": 5.3,
-     "injury": "ACTIVE",
+     "value": 5.2,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
      "name": "James Cook III",
      "pos": "RB",
      "team": "BUF",
-     "proj": 152.7,
+     "proj": 121.1,
      "last": 296.2,
-     "adp": 11.7,
+     "adp": 11.4,
      "pick": 11,
      "round": 2,
-     "value": -0.7,
+     "value": -0.4,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -304,25 +313,25 @@
      "name": "Ashton Jeanty",
      "pos": "RB",
      "team": "LV",
-     "proj": 100.5,
+     "proj": 95.8,
      "last": 243.1,
-     "adp": 35.4,
+     "adp": 35.0,
      "pick": 30,
      "round": 3,
-     "value": -5.4,
+     "value": -5.0,
      "injury": "ACTIVE",
-     "starter": false
+     "starter": true
     },
     {
      "name": "Nico Collins",
      "pos": "WR",
      "team": "HOU",
-     "proj": 124.5,
+     "proj": 103.0,
      "last": 224.2,
-     "adp": 33.9,
+     "adp": 31.6,
      "pick": 31,
      "round": 4,
-     "value": -2.9,
+     "value": -0.6,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -330,12 +339,12 @@
      "name": "Jared Goff",
      "pos": "QB",
      "team": "DET",
-     "proj": 169.2,
+     "proj": 153.2,
      "last": 376.5,
-     "adp": 126.7,
+     "adp": 124.5,
      "pick": 50,
      "round": 5,
-     "value": -76.7,
+     "value": -74.5,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -343,12 +352,12 @@
      "name": "Patrick Mahomes",
      "pos": "QB",
      "team": "KC",
-     "proj": 194.3,
+     "proj": 173.2,
      "last": 336.2,
-     "adp": 91.2,
+     "adp": 71.1,
      "pick": 51,
      "round": 6,
-     "value": -40.2,
+     "value": -20.1,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -356,12 +365,12 @@
      "name": "Jameson Williams",
      "pos": "WR",
      "team": "DET",
-     "proj": 95.8,
+     "proj": 86.8,
      "last": 219.9,
-     "adp": 81.3,
+     "adp": 84.3,
      "pick": 70,
      "round": 7,
-     "value": -11.3,
+     "value": -14.3,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -369,25 +378,25 @@
      "name": "Luther Burden III",
      "pos": "WR",
      "team": "CHI",
-     "proj": 115.7,
+     "proj": 88.3,
      "last": 127.9,
-     "adp": 73.9,
+     "adp": 72.9,
      "pick": 71,
      "round": 8,
-     "value": -2.9,
+     "value": -1.9,
      "injury": "ACTIVE",
-     "starter": true
+     "starter": false
     },
     {
      "name": "Tucker Kraft",
      "pos": "TE",
      "team": "GB",
-     "proj": 68.2,
+     "proj": 67.2,
      "last": 117.2,
-     "adp": 106.2,
+     "adp": 111.9,
      "pick": 90,
      "round": 9,
-     "value": -16.2,
+     "value": -21.9,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -395,38 +404,38 @@
      "name": "Jordan Addison",
      "pos": "WR",
      "team": "MIN",
-     "proj": 84.4,
+     "proj": 68.3,
      "last": 135.1,
-     "adp": 140.2,
+     "adp": 147.3,
      "pick": 110,
      "round": 11,
-     "value": -30.2,
-     "injury": "OUT",
+     "value": -37.3,
+     "injury": "DOUBTFUL",
      "starter": false
     },
     {
      "name": "Isaiah Likely",
      "pos": "TE",
      "team": "NYG",
-     "proj": 103.7,
+     "proj": 84.1,
      "last": 59.7,
-     "adp": 63.9,
+     "adp": 62.8,
      "pick": 111,
      "round": 12,
-     "value": 47.1,
-     "injury": "ACTIVE",
+     "value": 48.2,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
      "name": "C.J. Stroud",
      "pos": "QB",
      "team": "HOU",
-     "proj": 207.0,
+     "proj": 179.6,
      "last": 254.9,
-     "adp": 124.3,
+     "adp": 115.7,
      "pick": 150,
      "round": 15,
-     "value": 25.7,
+     "value": 34.3,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -434,9 +443,9 @@
      "name": "Alvin Kamara",
      "pos": "RB",
      "team": "NO",
-     "proj": 63.8,
+     "proj": 34.1,
      "last": 96.7,
-     "adp": 162.7,
+     "adp": 163.9,
      "pick": null,
      "round": null,
      "value": null,
@@ -447,9 +456,9 @@
      "name": "Jonah Coleman",
      "pos": "RB",
      "team": "DEN",
-     "proj": 135.8,
+     "proj": 113.8,
      "last": null,
-     "adp": 107.7,
+     "adp": 82.8,
      "pick": null,
      "round": null,
      "value": null,
@@ -460,9 +469,9 @@
      "name": "Spencer Shrader",
      "pos": "K",
      "team": "IND",
-     "proj": 65.8,
+     "proj": 56.4,
      "last": 56.0,
-     "adp": 132.8,
+     "adp": 151.7,
      "pick": null,
      "round": null,
      "value": null,
@@ -473,9 +482,22 @@
      "name": "Germie Bernard",
      "pos": "WR",
      "team": "PIT",
-     "proj": 26.0,
+     "proj": 48.4,
      "last": null,
-     "adp": 164.4,
+     "adp": 168.8,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "team": "DAL",
+     "proj": 47.1,
+     "last": 114.0,
+     "adp": 166.1,
      "pick": null,
      "round": null,
      "value": null,
@@ -483,1009 +505,10 @@
      "starter": false
     }
    ],
-   "score": 1.666,
+   "score": 1.304,
    "modelRank": 1,
    "modelGrade": "A+",
    "standing": 1
-  },
-  {
-   "id": 11,
-   "name": "She's Jay-len on my Waddle",
-   "abbrev": "RRT",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/ed603170-a225-11f1-9afc-5feb43d211a1",
-   "manager": {
-    "first": "Ryan",
-    "last": "Seeberger",
-    "nick": "Seeberger",
-    "notes": "1 seed in 2024 (lost final) then dead last in 2025 as 'Colorado Kool-aid'. Team is 'She's Jay-len on my Waddle', named after Jaylen Waddle only, who he did NOT draft (J Will has him). Nobody knows why Jay-len has a hyphen."
-   },
-   "draftSlot": 9,
-   "record": {
-    "w": 5,
-    "l": 5,
-    "pf": 1514.8,
-    "pa": 1348.0
-   },
-   "weekly": [
-    {
-     "wk": 1,
-     "pts": 119.2,
-     "opp": 8,
-     "oppPts": 180.0,
-     "win": false
-    },
-    {
-     "wk": 2,
-     "pts": 199.4,
-     "opp": 10,
-     "oppPts": 122.8,
-     "win": true
-    },
-    {
-     "wk": 3,
-     "pts": 152.9,
-     "opp": 1,
-     "oppPts": 177.9,
-     "win": false
-    },
-    {
-     "wk": 4,
-     "pts": 134.2,
-     "opp": 2,
-     "oppPts": 155.0,
-     "win": false
-    },
-    {
-     "wk": 5,
-     "pts": 127.0,
-     "opp": 4,
-     "oppPts": 152.5,
-     "win": false
-    },
-    {
-     "wk": 6,
-     "pts": 177.8,
-     "opp": 3,
-     "oppPts": 100.2,
-     "win": true
-    },
-    {
-     "wk": 7,
-     "pts": 151.3,
-     "opp": 6,
-     "oppPts": 89.3,
-     "win": true
-    },
-    {
-     "wk": 8,
-     "pts": 146.1,
-     "opp": 5,
-     "oppPts": 85.0,
-     "win": true
-    },
-    {
-     "wk": 9,
-     "pts": 117.5,
-     "opp": 7,
-     "oppPts": 159.9,
-     "win": false
-    },
-    {
-     "wk": 10,
-     "pts": 189.4,
-     "opp": 8,
-     "oppPts": 125.4,
-     "win": true
-    }
-   ],
-   "trans": {
-    "acquisitions": 11,
-    "drops": 10,
-    "trades": 0,
-    "moveToActive": 29
-   },
-   "startPts": 1196.0,
-   "benchPts": 445.2,
-   "lastYearStarterPts": 1843.4,
-   "valueTotal": -31.6,
-   "starters": {
-    "QB": {
-     "name": "Kirk Cousins",
-     "pos": "QB",
-     "proj": 162.1
-    },
-    "RB1": {
-     "name": "Christian McCaffrey",
-     "pos": "RB",
-     "proj": 160.4
-    },
-    "RB2": {
-     "name": "Bhayshul Tuten",
-     "pos": "RB",
-     "proj": 139.5
-    },
-    "WR1": {
-     "name": "Amon-Ra St. Brown",
-     "pos": "WR",
-     "proj": 151.6
-    },
-    "WR2": {
-     "name": "Chris Olave",
-     "pos": "WR",
-     "proj": 111.3
-    },
-    "TE": {
-     "name": "George Kittle",
-     "pos": "TE",
-     "proj": 107.7
-    },
-    "OP": {
-     "name": "Aaron Rodgers",
-     "pos": "QB",
-     "proj": 154.2
-    },
-    "FLEX": {
-     "name": "Tony Pollard",
-     "pos": "RB",
-     "proj": 124.9
-    },
-    "K": {
-     "name": "Tyler Bass",
-     "pos": "K",
-     "proj": 84.3
-    }
-   },
-   "steals": [
-    {
-     "name": "George Kittle",
-     "pos": "TE",
-     "pick": 92,
-     "round": 10,
-     "adp": 50.3,
-     "value": 41.7,
-     "proj": 107.7
-    },
-    {
-     "name": "Bhayshul Tuten",
-     "pos": "RB",
-     "pick": 69,
-     "round": 7,
-     "adp": 54.4,
-     "value": 14.6,
-     "proj": 139.5
-    },
-    {
-     "name": "Tony Pollard",
-     "pos": "RB",
-     "pick": 89,
-     "round": 9,
-     "adp": 83.4,
-     "value": 5.6,
-     "proj": 124.9
-    }
-   ],
-   "reaches": [
-    {
-     "name": "TreVeyon Henderson",
-     "pos": "RB",
-     "pick": 72,
-     "round": 8,
-     "adp": 125.3,
-     "value": -53.3,
-     "proj": 0.0
-    },
-    {
-     "name": "Jakobi Meyers",
-     "pos": "WR",
-     "pick": 113,
-     "round": 12,
-     "adp": 137.3,
-     "value": -24.3,
-     "proj": 90.6
-    },
-    {
-     "name": "DeVonta Smith",
-     "pos": "WR",
-     "pick": 52,
-     "round": 6,
-     "adp": 69.9,
-     "value": -17.9,
-     "proj": 104.5
-    }
-   ],
-   "posCounts": {
-    "RB": 5,
-    "WR": 7,
-    "QB": 3,
-    "TE": 1,
-    "K": 1
-   },
-   "questionable": [
-    "DeVonta Smith",
-    "TreVeyon Henderson"
-   ],
-   "rookies": [],
-   "qbs": [
-    {
-     "name": "Kirk Cousins",
-     "proj": 162.1,
-     "last": 123.7,
-     "round": null
-    },
-    {
-     "name": "Aaron Rodgers",
-     "proj": 154.2,
-     "last": 285.2,
-     "round": null
-    },
-    {
-     "name": "Matthew Stafford",
-     "proj": 122.5,
-     "last": 460.1,
-     "round": 4
-    }
-   ],
-   "firstPick": {
-    "name": "Christian McCaffrey",
-    "pos": "RB",
-    "pick": 9
-   },
-   "kickerRound": null,
-   "history": {
-    "2025": {
-     "id": 11,
-     "name": "Colorado Kool-aid",
-     "w": 5,
-     "l": 9,
-     "pf": 1801.9,
-     "pa": 1967.7,
-     "seed": 8,
-     "rank": 10,
-     "acq": 14,
-     "trades": 0
-    },
-    "2024": {
-     "id": 11,
-     "name": "Butt crack face mask",
-     "w": 10,
-     "l": 4,
-     "pf": 1792.0,
-     "pa": 1667.7,
-     "seed": 1,
-     "rank": 2,
-     "acq": 17,
-     "trades": 0
-    }
-   },
-   "roster": [
-    {
-     "name": "Christian McCaffrey",
-     "pos": "RB",
-     "team": "SF",
-     "proj": 160.4,
-     "last": 416.6,
-     "adp": 7.5,
-     "pick": 9,
-     "round": 1,
-     "value": 1.5,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Amon-Ra St. Brown",
-     "pos": "WR",
-     "team": "DET",
-     "proj": 151.6,
-     "last": 324.0,
-     "adp": 10.2,
-     "pick": 12,
-     "round": 2,
-     "value": 1.8,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Chris Olave",
-     "pos": "WR",
-     "team": "NO",
-     "proj": 111.3,
-     "last": 266.0,
-     "adp": 30.3,
-     "pick": 29,
-     "round": 3,
-     "value": -1.3,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Matthew Stafford",
-     "pos": "QB",
-     "team": "LAR",
-     "proj": 122.5,
-     "last": 460.1,
-     "adp": 131.1,
-     "pick": 32,
-     "round": 4,
-     "value": -99.1,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "DeVonta Smith",
-     "pos": "WR",
-     "team": "PHI",
-     "proj": 104.5,
-     "last": 201.8,
-     "adp": 69.9,
-     "pick": 52,
-     "round": 6,
-     "value": -17.9,
-     "injury": "QUESTIONABLE",
-     "starter": false
-    },
-    {
-     "name": "Bhayshul Tuten",
-     "pos": "RB",
-     "team": "JAX",
-     "proj": 139.5,
-     "last": 86.6,
-     "adp": 54.4,
-     "pick": 69,
-     "round": 7,
-     "value": 14.6,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "TreVeyon Henderson",
-     "pos": "RB",
-     "team": "NE",
-     "proj": 0.0,
-     "last": 204.2,
-     "adp": 125.3,
-     "pick": 72,
-     "round": 8,
-     "value": -53.3,
-     "injury": "INJURY_RESERVE",
-     "starter": false
-    },
-    {
-     "name": "Tony Pollard",
-     "pos": "RB",
-     "team": "TEN",
-     "proj": 124.9,
-     "last": 179.8,
-     "adp": 83.4,
-     "pick": 89,
-     "round": 9,
-     "value": 5.6,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "George Kittle",
-     "pos": "TE",
-     "team": "SF",
-     "proj": 107.7,
-     "last": 161.5,
-     "adp": 50.3,
-     "pick": 92,
-     "round": 10,
-     "value": 41.7,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Jakobi Meyers",
-     "pos": "WR",
-     "team": "JAX",
-     "proj": 90.6,
-     "last": 173.8,
-     "adp": 137.3,
-     "pick": 113,
-     "round": 12,
-     "value": -24.3,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Jalen Coker",
-     "pos": "WR",
-     "team": "CAR",
-     "proj": 66.4,
-     "last": 88.4,
-     "adp": 131.8,
-     "pick": 132,
-     "round": 14,
-     "value": 0.2,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Kirk Cousins",
-     "pos": "QB",
-     "team": "MIN",
-     "proj": 162.1,
-     "last": 123.7,
-     "adp": 148.2,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Aaron Rodgers",
-     "pos": "QB",
-     "team": "PIT",
-     "proj": 154.2,
-     "last": 285.2,
-     "adp": 165.1,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Tre Tucker",
-     "pos": "WR",
-     "team": "LV",
-     "proj": 59.0,
-     "last": 161.7,
-     "adp": 162.4,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Tyler Bass",
-     "pos": "K",
-     "team": "BUF",
-     "proj": 84.3,
-     "last": 0.0,
-     "adp": 143.1,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Audric Estime",
-     "pos": "RB",
-     "team": "NO",
-     "proj": 38.2,
-     "last": 48.1,
-     "adp": 169.1,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Mack Hollins",
-     "pos": "WR",
-     "team": "NE",
-     "proj": 61.2,
-     "last": 113.4,
-     "adp": 169.8,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    }
-   ],
-   "score": 0.974,
-   "modelRank": 2,
-   "modelGrade": "A",
-   "standing": 5
-  },
-  {
-   "id": 7,
-   "name": "The Slice Masters",
-   "abbrev": "SLCE",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/90/Magic8ball.jpg",
-   "manager": {
-    "first": "Jackson",
-    "last": "Wille",
-    "nick": "J Will",
-    "notes": "5-9 both years (8th, 9th). Logo is a Magic 8-Ball. Drafted the Jaylen Waddle that Ryan's team is named after."
-   },
-   "draftSlot": 6,
-   "record": {
-    "w": 4,
-    "l": 6,
-    "pf": 1398.6,
-    "pa": 1406.6
-   },
-   "weekly": [
-    {
-     "wk": 1,
-     "pts": 143.1,
-     "opp": 1,
-     "oppPts": 150.3,
-     "win": false
-    },
-    {
-     "wk": 2,
-     "pts": 108.2,
-     "opp": 2,
-     "oppPts": 179.9,
-     "win": false
-    },
-    {
-     "wk": 3,
-     "pts": 148.1,
-     "opp": 4,
-     "oppPts": 144.3,
-     "win": true
-    },
-    {
-     "wk": 4,
-     "pts": 117.1,
-     "opp": 3,
-     "oppPts": 126.9,
-     "win": false
-    },
-    {
-     "wk": 5,
-     "pts": 184.8,
-     "opp": 6,
-     "oppPts": 114.4,
-     "win": true
-    },
-    {
-     "wk": 6,
-     "pts": 96.7,
-     "opp": 5,
-     "oppPts": 98.8,
-     "win": false
-    },
-    {
-     "wk": 7,
-     "pts": 158.6,
-     "opp": 10,
-     "oppPts": 116.6,
-     "win": true
-    },
-    {
-     "wk": 8,
-     "pts": 114.3,
-     "opp": 8,
-     "oppPts": 158.8,
-     "win": false
-    },
-    {
-     "wk": 9,
-     "pts": 159.9,
-     "opp": 11,
-     "oppPts": 117.5,
-     "win": true
-    },
-    {
-     "wk": 10,
-     "pts": 167.8,
-     "opp": 1,
-     "oppPts": 199.1,
-     "win": false
-    }
-   ],
-   "trans": {
-    "acquisitions": 13,
-    "drops": 12,
-    "trades": 0,
-    "moveToActive": 33
-   },
-   "startPts": 1170.7,
-   "benchPts": 423.3,
-   "lastYearStarterPts": 1317.3,
-   "valueTotal": -53.1,
-   "starters": {
-    "QB": {
-     "name": "Jayden Daniels",
-     "pos": "QB",
-     "proj": 197.3
-    },
-    "RB1": {
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "proj": 145.1
-    },
-    "RB2": {
-     "name": "Cam Skattebo",
-     "pos": "RB",
-     "proj": 125.6
-    },
-    "WR1": {
-     "name": "CeeDee Lamb",
-     "pos": "WR",
-     "proj": 141.4
-    },
-    "WR2": {
-     "name": "DJ Moore",
-     "pos": "WR",
-     "proj": 107.1
-    },
-    "TE": {
-     "name": "Brock Bowers",
-     "pos": "TE",
-     "proj": 109.4
-    },
-    "OP": {
-     "name": "Deshaun Watson",
-     "pos": "QB",
-     "proj": 133.0
-    },
-    "FLEX": {
-     "name": "Jaylen Warren",
-     "pos": "RB",
-     "proj": 122.8
-    },
-    "K": {
-     "name": "Cam Little",
-     "pos": "K",
-     "proj": 89.0
-    }
-   },
-   "steals": [
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "pick": 106,
-     "round": 11,
-     "adp": 47.0,
-     "value": 59.0,
-     "proj": 104.6
-    },
-    {
-     "name": "Cam Little",
-     "pos": "K",
-     "pick": 151,
-     "round": 16,
-     "adp": 111.2,
-     "value": 39.8,
-     "proj": 89.0
-    },
-    {
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "pick": 55,
-     "round": 6,
-     "adp": 38.7,
-     "value": 16.3,
-     "proj": 145.1
-    }
-   ],
-   "reaches": [
-    {
-     "name": "Jeremiyah Love",
-     "pos": "RB",
-     "pick": 26,
-     "round": 3,
-     "adp": 64.9,
-     "value": -38.9,
-     "proj": 47.7
-    },
-    {
-     "name": "Jaylen Waddle",
-     "pos": "WR",
-     "pick": 66,
-     "round": 7,
-     "adp": 104.2,
-     "value": -38.2,
-     "proj": 91.1
-    },
-    {
-     "name": "Michael Pittman Jr.",
-     "pos": "WR",
-     "pick": 95,
-     "round": 10,
-     "adp": 130.8,
-     "value": -35.8,
-     "proj": 48.9
-    }
-   ],
-   "posCounts": {
-    "QB": 3,
-    "WR": 5,
-    "RB": 6,
-    "TE": 2,
-    "K": 1
-   },
-   "questionable": [
-    "Jeremiyah Love",
-    "Brock Bowers",
-    "Jaylen Waddle",
-    "Michael Pittman Jr."
-   ],
-   "rookies": [
-    "Jeremiyah Love",
-    "Emmett Johnson"
-   ],
-   "qbs": [
-    {
-     "name": "Jayden Daniels",
-     "proj": 197.3,
-     "last": 128.8,
-     "round": 1
-    },
-    {
-     "name": "Deshaun Watson",
-     "proj": 133.0,
-     "last": 0.0,
-     "round": null
-    },
-    {
-     "name": "Michael Penix Jr.",
-     "proj": 111.1,
-     "last": 143.0,
-     "round": null
-    }
-   ],
-   "firstPick": {
-    "name": "Jayden Daniels",
-    "pos": "QB",
-    "pick": 6
-   },
-   "kickerRound": 16,
-   "history": {
-    "2025": {
-     "id": 7,
-     "name": "The Slice Masters",
-     "w": 5,
-     "l": 9,
-     "pf": 1676.6,
-     "pa": 1884.3,
-     "seed": 9,
-     "rank": 9,
-     "acq": 11,
-     "trades": 0
-    },
-    "2024": {
-     "id": 7,
-     "name": "The Slice Masters",
-     "w": 5,
-     "l": 9,
-     "pf": 1546.2,
-     "pa": 1761.4,
-     "seed": 9,
-     "rank": 8,
-     "acq": 10,
-     "trades": 0
-    }
-   },
-   "roster": [
-    {
-     "name": "Jayden Daniels",
-     "pos": "QB",
-     "team": "WSH",
-     "proj": 197.3,
-     "last": 128.8,
-     "adp": 59.4,
-     "pick": 6,
-     "round": 1,
-     "value": -53.4,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "CeeDee Lamb",
-     "pos": "WR",
-     "team": "DAL",
-     "proj": 141.4,
-     "last": 200.9,
-     "adp": 10.5,
-     "pick": 15,
-     "round": 2,
-     "value": 4.5,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Jeremiyah Love",
-     "pos": "RB",
-     "team": "ARI",
-     "proj": 47.7,
-     "last": null,
-     "adp": 64.9,
-     "pick": 26,
-     "round": 3,
-     "value": -38.9,
-     "injury": "INJURY_RESERVE",
-     "starter": false
-    },
-    {
-     "name": "Brock Bowers",
-     "pos": "TE",
-     "team": "LV",
-     "proj": 109.4,
-     "last": 176.2,
-     "adp": 22.6,
-     "pick": 35,
-     "round": 4,
-     "value": 12.4,
-     "injury": "QUESTIONABLE",
-     "starter": true
-    },
-    {
-     "name": "Cam Skattebo",
-     "pos": "RB",
-     "team": "NYG",
-     "proj": 125.6,
-     "last": 125.7,
-     "adp": 66.9,
-     "pick": 46,
-     "round": 5,
-     "value": -20.9,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "team": "TB",
-     "proj": 145.1,
-     "last": 136.5,
-     "adp": 38.7,
-     "pick": 55,
-     "round": 6,
-     "value": 16.3,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "DJ Moore",
-     "pos": "WR",
-     "team": "BUF",
-     "proj": 107.1,
-     "last": 170.1,
-     "adp": 77.2,
-     "pick": 60,
-     "round": 6,
-     "value": -17.2,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Jaylen Waddle",
-     "pos": "WR",
-     "team": "DEN",
-     "proj": 91.1,
-     "last": 193.8,
-     "adp": 104.2,
-     "pick": 66,
-     "round": 7,
-     "value": -38.2,
-     "injury": "QUESTIONABLE",
-     "starter": false
-    },
-    {
-     "name": "Jaylen Warren",
-     "pos": "RB",
-     "team": "PIT",
-     "proj": 122.8,
-     "last": 217.1,
-     "adp": 69.3,
-     "pick": 75,
-     "round": 8,
-     "value": 5.7,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Michael Pittman Jr.",
-     "pos": "WR",
-     "team": "PIT",
-     "proj": 48.9,
-     "last": 202.4,
-     "adp": 130.8,
-     "pick": 95,
-     "round": 10,
-     "value": -35.8,
-     "injury": "INJURY_RESERVE",
-     "starter": false
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "team": "GB",
-     "proj": 104.6,
-     "last": 132.4,
-     "adp": 47.0,
-     "pick": 106,
-     "round": 11,
-     "value": 59.0,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Tyler Allgeier",
-     "pos": "RB",
-     "team": "ARI",
-     "proj": 54.6,
-     "last": 123.0,
-     "adp": 161.6,
-     "pick": 135,
-     "round": 14,
-     "value": -26.6,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Cam Little",
-     "pos": "K",
-     "team": "JAX",
-     "proj": 89.0,
-     "last": 162.0,
-     "adp": 111.2,
-     "pick": 151,
-     "round": 16,
-     "value": 39.8,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Michael Penix Jr.",
-     "pos": "QB",
-     "team": "ATL",
-     "proj": 111.1,
-     "last": 143.0,
-     "adp": 169.3,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Michael Mayer",
-     "pos": "TE",
-     "team": "LV",
-     "proj": 50.2,
-     "last": 73.8,
-     "adp": 169.2,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Deshaun Watson",
-     "pos": "QB",
-     "team": "CLE",
-     "proj": 133.0,
-     "last": 0.0,
-     "adp": 169.2,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Emmett Johnson",
-     "pos": "RB",
-     "team": "KC",
-     "proj": 61.9,
-     "last": null,
-     "adp": 152.6,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    }
-   ],
-   "score": 0.644,
-   "modelRank": 3,
-   "modelGrade": "A",
-   "standing": 8
   },
   {
    "id": 1,
@@ -1500,10 +523,10 @@
    },
    "draftSlot": 1,
    "record": {
-    "w": 7,
+    "w": 8,
     "l": 3,
-    "pf": 1510.5,
-    "pa": 1449.5
+    "pf": 1672.5,
+    "pa": 1548.6
    },
    "weekly": [
     {
@@ -1575,63 +598,70 @@
      "opp": 7,
      "oppPts": 167.8,
      "win": true
+    },
+    {
+     "wk": 11,
+     "pts": 162.0,
+     "opp": 8,
+     "oppPts": 99.1,
+     "win": true
     }
    ],
    "trans": {
-    "acquisitions": 17,
-    "drops": 16,
+    "acquisitions": 18,
+    "drops": 17,
     "trades": 0,
-    "moveToActive": 33
+    "moveToActive": 39
    },
-   "startPts": 1152.6,
-   "benchPts": 441.1,
-   "lastYearStarterPts": 1963.7,
-   "valueTotal": -88.3,
+   "startPts": 1062.3,
+   "benchPts": 415.2,
+   "lastYearStarterPts": 1888.8,
+   "valueTotal": -87.9,
    "starters": {
     "QB": {
      "name": "Joe Burrow",
      "pos": "QB",
-     "proj": 230.9
+     "proj": 203.7
     },
     "RB1": {
      "name": "Jahmyr Gibbs",
      "pos": "RB",
-     "proj": 193.2
+     "proj": 180.6
     },
     "RB2": {
      "name": "Josh Jacobs",
      "pos": "RB",
-     "proj": 97.7
+     "proj": 96.5
     },
     "WR1": {
      "name": "Parker Washington",
      "pos": "WR",
-     "proj": 126.0
+     "proj": 112.7
     },
     "WR2": {
-     "name": "Drake London",
+     "name": "Mike Evans",
      "pos": "WR",
-     "proj": 102.0
+     "proj": 107.9
     },
     "TE": {
-     "name": "Tyler Warren",
+     "name": "Pat Freiermuth",
      "pos": "TE",
-     "proj": 60.5
+     "proj": 51.8
     },
     "OP": {
      "name": "Dak Prescott",
      "pos": "QB",
-     "proj": 159.9
+     "proj": 133.1
     },
     "FLEX": {
-     "name": "Mike Evans",
+     "name": "Drake London",
      "pos": "WR",
-     "proj": 100.0
+     "proj": 103.4
     },
     "K": {
      "name": "Chris Boswell",
      "pos": "K",
-     "proj": 82.4
+     "proj": 72.6
     }
    },
    "steals": [
@@ -1640,27 +670,27 @@
      "pos": "WR",
      "pick": 81,
      "round": 9,
-     "adp": 66.9,
-     "value": 14.1,
-     "proj": 126.0
+     "adp": 58.5,
+     "value": 22.5,
+     "proj": 112.7
     },
     {
-     "name": "Chris Boswell",
-     "pos": "K",
-     "pick": 160,
-     "round": 16,
-     "adp": 153.0,
-     "value": 7.0,
-     "proj": 82.4
+     "name": "Mike Evans",
+     "pos": "WR",
+     "pick": 100,
+     "round": 10,
+     "adp": 88.2,
+     "value": 11.8,
+     "proj": 107.9
     },
     {
      "name": "Deebo Samuel Sr.",
      "pos": "WR",
      "pick": 141,
      "round": 15,
-     "adp": 140.1,
-     "value": 0.9,
-     "proj": 86.0
+     "adp": 131.5,
+     "value": 9.5,
+     "proj": 79.3
     }
    ],
    "reaches": [
@@ -1669,41 +699,40 @@
      "pos": "RB",
      "pick": 101,
      "round": 11,
-     "adp": 141.2,
-     "value": -40.2,
-     "proj": 63.7
+     "adp": 138.5,
+     "value": -37.5,
+     "proj": 54.9
     },
     {
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "pick": 80,
      "round": 8,
-     "adp": 110.8,
-     "value": -30.8,
-     "proj": 85.1
+     "adp": 116.3,
+     "value": -36.3,
+     "proj": 84.1
     },
     {
-     "name": "RJ Harvey",
+     "name": "Woody Marks",
      "pos": "RB",
-     "pick": 121,
+     "pick": 130,
      "round": 13,
-     "adp": 151.6,
-     "value": -30.6,
-     "proj": 0.0
+     "adp": 165.6,
+     "value": -35.6,
+     "proj": 56.6
     }
    ],
    "posCounts": {
-    "RB": 7,
+    "RB": 6,
     "QB": 3,
     "WR": 5,
-    "TE": 1,
+    "TE": 2,
     "K": 1
    },
    "questionable": [
+    "Zay Flowers",
     "Mike Evans",
-    "Kyle Monangai",
     "RJ Harvey",
-    "Sam Darnold",
     "Woody Marks",
     "Josh Jacobs"
    ],
@@ -1711,19 +740,19 @@
    "qbs": [
     {
      "name": "Joe Burrow",
-     "proj": 230.9,
+     "proj": 203.7,
      "last": 173.1,
      "round": 2
     },
     {
      "name": "Dak Prescott",
-     "proj": 159.9,
+     "proj": 133.1,
      "last": 387.7,
      "round": 4
     },
     {
      "name": "Sam Darnold",
-     "proj": 111.2,
+     "proj": 108.8,
      "last": 276.5,
      "round": 13
     }
@@ -1765,12 +794,12 @@
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "team": "DET",
-     "proj": 193.2,
+     "proj": 180.6,
      "last": 364.9,
-     "adp": 1.7,
+     "adp": 1.6,
      "pick": 1,
      "round": 1,
-     "value": -0.7,
+     "value": -0.6,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -1778,12 +807,12 @@
      "name": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
-     "proj": 230.9,
+     "proj": 203.7,
      "last": 173.1,
-     "adp": 28.6,
+     "adp": 24.5,
      "pick": 20,
      "round": 2,
-     "value": -8.6,
+     "value": -4.5,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -1791,12 +820,12 @@
      "name": "Drake London",
      "pos": "WR",
      "team": "ATL",
-     "proj": 102.0,
+     "proj": 103.4,
      "last": 199.9,
-     "adp": 29.0,
+     "adp": 30.1,
      "pick": 21,
      "round": 3,
-     "value": -8.0,
+     "value": -9.1,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -1804,12 +833,12 @@
      "name": "Dak Prescott",
      "pos": "QB",
      "team": "DAL",
-     "proj": 159.9,
+     "proj": 133.1,
      "last": 387.7,
-     "adp": 89.0,
+     "adp": 68.6,
      "pick": 40,
      "round": 4,
-     "value": -49.0,
+     "value": -28.6,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -1817,38 +846,38 @@
      "name": "Zay Flowers",
      "pos": "WR",
      "team": "BAL",
-     "proj": 95.1,
+     "proj": 86.4,
      "last": 237.3,
-     "adp": 51.1,
+     "adp": 56.8,
      "pick": 41,
      "round": 5,
-     "value": -10.1,
-     "injury": "ACTIVE",
+     "value": -15.8,
+     "injury": "QUESTIONABLE",
      "starter": false
     },
     {
      "name": "Tyler Warren",
      "pos": "TE",
      "team": "IND",
-     "proj": 60.5,
+     "proj": 46.2,
      "last": 188.5,
-     "adp": 70.9,
+     "adp": 77.2,
      "pick": 61,
      "round": 7,
-     "value": -9.9,
+     "value": -16.2,
      "injury": "ACTIVE",
-     "starter": true
+     "starter": false
     },
     {
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "team": "NE",
-     "proj": 85.1,
+     "proj": 84.1,
      "last": 172.8,
-     "adp": 110.8,
+     "adp": 116.3,
      "pick": 80,
      "round": 8,
-     "value": -30.8,
+     "value": -36.3,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -1856,12 +885,12 @@
      "name": "Parker Washington",
      "pos": "WR",
      "team": "JAX",
-     "proj": 126.0,
+     "proj": 112.7,
      "last": 184.7,
-     "adp": 66.9,
+     "adp": 58.5,
      "pick": 81,
      "round": 9,
-     "value": 14.1,
+     "value": 22.5,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -1869,12 +898,12 @@
      "name": "Mike Evans",
      "pos": "WR",
      "team": "SF",
-     "proj": 100.0,
+     "proj": 107.9,
      "last": 84.8,
-     "adp": 100.2,
+     "adp": 88.2,
      "pick": 100,
      "round": 10,
-     "value": -0.2,
+     "value": 11.8,
      "injury": "QUESTIONABLE",
      "starter": true
     },
@@ -1882,25 +911,25 @@
      "name": "Kyle Monangai",
      "pos": "RB",
      "team": "CHI",
-     "proj": 63.7,
+     "proj": 54.9,
      "last": 146.7,
-     "adp": 141.2,
+     "adp": 138.5,
      "pick": 101,
      "round": 11,
-     "value": -40.2,
-     "injury": "QUESTIONABLE",
+     "value": -37.5,
+     "injury": "ACTIVE",
      "starter": false
     },
     {
      "name": "Josh Jacobs",
      "pos": "RB",
      "team": "GB",
-     "proj": 97.7,
+     "proj": 96.5,
      "last": 233.1,
-     "adp": 109.5,
+     "adp": 113.7,
      "pick": 107,
      "round": 11,
-     "value": -2.5,
+     "value": -6.7,
      "injury": "OUT",
      "starter": true
     },
@@ -1908,12 +937,12 @@
      "name": "RJ Harvey",
      "pos": "RB",
      "team": "DEN",
-     "proj": 0.0,
+     "proj": 49.9,
      "last": 204.6,
-     "adp": 151.6,
+     "adp": 151.7,
      "pick": 121,
      "round": 13,
-     "value": -30.6,
+     "value": -30.7,
      "injury": "INJURY_RESERVE",
      "starter": false
     },
@@ -1921,38 +950,38 @@
      "name": "Sam Darnold",
      "pos": "QB",
      "team": "SEA",
-     "proj": 111.2,
+     "proj": 108.8,
      "last": 276.5,
      "adp": 168.6,
      "pick": 127,
      "round": 13,
      "value": -41.6,
-     "injury": "OUT",
+     "injury": "ACTIVE",
      "starter": false
     },
     {
      "name": "Woody Marks",
      "pos": "RB",
      "team": "HOU",
-     "proj": 55.7,
+     "proj": 56.6,
      "last": 151.1,
-     "adp": 157.8,
+     "adp": 165.6,
      "pick": 130,
      "round": 13,
-     "value": -27.8,
-     "injury": "DOUBTFUL",
+     "value": -35.6,
+     "injury": "QUESTIONABLE",
      "starter": false
     },
     {
      "name": "Deebo Samuel Sr.",
      "pos": "WR",
      "team": "SF",
-     "proj": 86.0,
+     "proj": 79.3,
      "last": 188.2,
-     "adp": 140.1,
+     "adp": 131.5,
      "pick": 141,
      "round": 15,
-     "value": 0.9,
+     "value": 9.5,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -1960,22 +989,531 @@
      "name": "Chris Boswell",
      "pos": "K",
      "team": "PIT",
-     "proj": 82.4,
+     "proj": 72.6,
      "last": 147.0,
-     "adp": 153.0,
+     "adp": 160.0,
      "pick": 160,
      "round": 16,
-     "value": 7.0,
+     "value": 0.0,
      "injury": "ACTIVE",
      "starter": true
     },
     {
-     "name": "Corey Kiner",
+     "name": "Pat Freiermuth",
+     "pos": "TE",
+     "team": "PIT",
+     "proj": 51.8,
+     "last": 113.6,
+     "adp": 166.2,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": true
+    }
+   ],
+   "score": 0.851,
+   "modelRank": 2,
+   "modelGrade": "A",
+   "standing": 2
+  },
+  {
+   "id": 7,
+   "name": "The Slice Masters",
+   "abbrev": "SLCE",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/9/90/Magic8ball.jpg",
+   "manager": {
+    "first": "Jackson",
+    "last": "Wille",
+    "nick": "J Will",
+    "notes": "5-9 both years (8th, 9th). Logo is a Magic 8-Ball. Drafted the Jaylen Waddle that Ryan's team is named after."
+   },
+   "draftSlot": 6,
+   "record": {
+    "w": 4,
+    "l": 7,
+    "pf": 1537.8,
+    "pa": 1561.3
+   },
+   "weekly": [
+    {
+     "wk": 1,
+     "pts": 143.1,
+     "opp": 1,
+     "oppPts": 150.3,
+     "win": false
+    },
+    {
+     "wk": 2,
+     "pts": 108.2,
+     "opp": 2,
+     "oppPts": 179.9,
+     "win": false
+    },
+    {
+     "wk": 3,
+     "pts": 148.1,
+     "opp": 4,
+     "oppPts": 144.3,
+     "win": true
+    },
+    {
+     "wk": 4,
+     "pts": 117.1,
+     "opp": 3,
+     "oppPts": 126.9,
+     "win": false
+    },
+    {
+     "wk": 5,
+     "pts": 184.8,
+     "opp": 6,
+     "oppPts": 114.4,
+     "win": true
+    },
+    {
+     "wk": 6,
+     "pts": 96.7,
+     "opp": 5,
+     "oppPts": 98.8,
+     "win": false
+    },
+    {
+     "wk": 7,
+     "pts": 158.6,
+     "opp": 10,
+     "oppPts": 116.6,
+     "win": true
+    },
+    {
+     "wk": 8,
+     "pts": 114.3,
+     "opp": 8,
+     "oppPts": 158.8,
+     "win": false
+    },
+    {
+     "wk": 9,
+     "pts": 159.9,
+     "opp": 11,
+     "oppPts": 117.5,
+     "win": true
+    },
+    {
+     "wk": 10,
+     "pts": 167.8,
+     "opp": 1,
+     "oppPts": 199.1,
+     "win": false
+    },
+    {
+     "wk": 11,
+     "pts": 139.2,
+     "opp": 2,
+     "oppPts": 154.7,
+     "win": false
+    }
+   ],
+   "trans": {
+    "acquisitions": 13,
+    "drops": 12,
+    "trades": 0,
+    "moveToActive": 40
+   },
+   "startPts": 1054.0,
+   "benchPts": 394.7,
+   "lastYearStarterPts": 1279.6,
+   "valueTotal": -67.2,
+   "starters": {
+    "QB": {
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "proj": 170.3
+    },
+    "RB1": {
+     "name": "Bucky Irving",
      "pos": "RB",
-     "team": "NE",
+     "proj": 139.7
+    },
+    "RB2": {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "proj": 109.5
+    },
+    "WR1": {
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "proj": 120.5
+    },
+    "WR2": {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "proj": 103.1
+    },
+    "TE": {
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "proj": 95.9
+    },
+    "OP": {
+     "name": "Deshaun Watson",
+     "pos": "QB",
+     "proj": 132.1
+    },
+    "FLEX": {
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "proj": 102.0
+    },
+    "K": {
+     "name": "Cam Little",
+     "pos": "K",
+     "proj": 80.9
+    }
+   },
+   "steals": [
+    {
+     "name": "Cam Little",
+     "pos": "K",
+     "pick": 151,
+     "round": 16,
+     "adp": 95.4,
+     "value": 55.6,
+     "proj": 80.9
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "pick": 106,
+     "round": 11,
+     "adp": 52.9,
+     "value": 53.1,
+     "proj": 103.1
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "pick": 55,
+     "round": 6,
+     "adp": 34.7,
+     "value": 20.3,
+     "proj": 139.7
+    }
+   ],
+   "reaches": [
+    {
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "pick": 26,
+     "round": 3,
+     "adp": 71.1,
+     "value": -45.1,
+     "proj": 45.6
+    },
+    {
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "pick": 66,
+     "round": 7,
+     "adp": 105.3,
+     "value": -39.3,
+     "proj": 75.4
+    },
+    {
+     "name": "Michael Pittman Jr.",
+     "pos": "WR",
+     "pick": 95,
+     "round": 10,
+     "adp": 130.0,
+     "value": -35.0,
+     "proj": 34.6
+    }
+   ],
+   "posCounts": {
+    "QB": 3,
+    "WR": 5,
+    "RB": 6,
+    "TE": 2,
+    "K": 1
+   },
+   "questionable": [
+    "Jeremiyah Love",
+    "Brock Bowers",
+    "Michael Pittman Jr.",
+    "Christian Watson"
+   ],
+   "rookies": [
+    "Jeremiyah Love",
+    "Emmett Johnson"
+   ],
+   "qbs": [
+    {
+     "name": "Jayden Daniels",
+     "proj": 170.3,
+     "last": 128.8,
+     "round": 1
+    },
+    {
+     "name": "Deshaun Watson",
+     "proj": 132.1,
+     "last": 0.0,
+     "round": null
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "proj": 113.6,
+     "last": 143.0,
+     "round": null
+    }
+   ],
+   "firstPick": {
+    "name": "Jayden Daniels",
+    "pos": "QB",
+    "pick": 6
+   },
+   "kickerRound": 16,
+   "history": {
+    "2025": {
+     "id": 7,
+     "name": "The Slice Masters",
+     "w": 5,
+     "l": 9,
+     "pf": 1676.6,
+     "pa": 1884.3,
+     "seed": 9,
+     "rank": 9,
+     "acq": 11,
+     "trades": 0
+    },
+    "2024": {
+     "id": 7,
+     "name": "The Slice Masters",
+     "w": 5,
+     "l": 9,
+     "pf": 1546.2,
+     "pa": 1761.4,
+     "seed": 9,
+     "rank": 8,
+     "acq": 10,
+     "trades": 0
+    }
+   },
+   "roster": [
+    {
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "team": "WSH",
+     "proj": 170.3,
+     "last": 128.8,
+     "adp": 58.5,
+     "pick": 6,
+     "round": 1,
+     "value": -52.5,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "team": "DAL",
+     "proj": 120.5,
+     "last": 200.9,
+     "adp": 9.4,
+     "pick": 15,
+     "round": 2,
+     "value": 5.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "team": "ARI",
+     "proj": 45.6,
+     "last": null,
+     "adp": 71.1,
+     "pick": 26,
+     "round": 3,
+     "value": -45.1,
+     "injury": "INJURY_RESERVE",
+     "starter": false
+    },
+    {
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "proj": 95.9,
+     "last": 176.2,
+     "adp": 26.8,
+     "pick": 35,
+     "round": 4,
+     "value": 8.2,
+     "injury": "QUESTIONABLE",
+     "starter": true
+    },
+    {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "team": "NYG",
+     "proj": 109.5,
+     "last": 125.7,
+     "adp": 59.9,
+     "pick": 46,
+     "round": 5,
+     "value": -13.9,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "proj": 139.7,
+     "last": 136.5,
+     "adp": 34.7,
+     "pick": 55,
+     "round": 6,
+     "value": 20.3,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "DJ Moore",
+     "pos": "WR",
+     "team": "BUF",
+     "proj": 93.2,
+     "last": 170.1,
+     "adp": 75.0,
+     "pick": 60,
+     "round": 6,
+     "value": -15.0,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "team": "DEN",
+     "proj": 75.4,
+     "last": 193.8,
+     "adp": 105.3,
+     "pick": 66,
+     "round": 7,
+     "value": -39.3,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "team": "PIT",
+     "proj": 102.0,
+     "last": 217.1,
+     "adp": 81.1,
+     "pick": 75,
+     "round": 8,
+     "value": -6.1,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Michael Pittman Jr.",
+     "pos": "WR",
+     "team": "PIT",
      "proj": 34.6,
-     "last": 9.3,
+     "last": 202.4,
+     "adp": 130.0,
+     "pick": 95,
+     "round": 10,
+     "value": -35.0,
+     "injury": "INJURY_RESERVE",
+     "starter": false
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "proj": 103.1,
+     "last": 132.4,
+     "adp": 52.9,
+     "pick": 106,
+     "round": 11,
+     "value": 53.1,
+     "injury": "QUESTIONABLE",
+     "starter": true
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "proj": 41.6,
+     "last": 123.0,
+     "adp": 167.1,
+     "pick": 135,
+     "round": 14,
+     "value": -32.1,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Cam Little",
+     "pos": "K",
+     "team": "JAX",
+     "proj": 80.9,
+     "last": 162.0,
+     "adp": 95.4,
+     "pick": 151,
+     "round": 16,
+     "value": 55.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "team": "ATL",
+     "proj": 113.6,
+     "last": 143.0,
+     "adp": 169.6,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "team": "LV",
+     "proj": 36.5,
+     "last": 73.8,
      "adp": 169.1,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Deshaun Watson",
+     "pos": "QB",
+     "team": "CLE",
+     "proj": 132.1,
+     "last": 0.0,
+     "adp": 168.4,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Emmett Johnson",
+     "pos": "RB",
+     "team": "KC",
+     "proj": 66.9,
+     "last": null,
+     "adp": 109.9,
      "pick": null,
      "round": null,
      "value": null,
@@ -1983,10 +1521,515 @@
      "starter": false
     }
    ],
-   "score": 0.472,
+   "score": 0.779,
+   "modelRank": 3,
+   "modelGrade": "A",
+   "standing": 8
+  },
+  {
+   "id": 11,
+   "name": "She's Jay-len on my Waddle",
+   "abbrev": "RRT",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/ed603170-a225-11f1-9afc-5feb43d211a1",
+   "manager": {
+    "first": "Ryan",
+    "last": "Seeberger",
+    "nick": "Seeberger",
+    "notes": "1 seed in 2024 (lost final) then dead last in 2025 as 'Colorado Kool-aid'. Team is 'She's Jay-len on my Waddle', named after Jaylen Waddle only, who he did NOT draft (J Will has him). Nobody knows why Jay-len has a hyphen."
+   },
+   "draftSlot": 9,
+   "record": {
+    "w": 6,
+    "l": 5,
+    "pf": 1644.5,
+    "pa": 1461.2
+   },
+   "weekly": [
+    {
+     "wk": 1,
+     "pts": 119.2,
+     "opp": 8,
+     "oppPts": 180.0,
+     "win": false
+    },
+    {
+     "wk": 2,
+     "pts": 199.4,
+     "opp": 10,
+     "oppPts": 122.8,
+     "win": true
+    },
+    {
+     "wk": 3,
+     "pts": 152.9,
+     "opp": 1,
+     "oppPts": 177.9,
+     "win": false
+    },
+    {
+     "wk": 4,
+     "pts": 134.2,
+     "opp": 2,
+     "oppPts": 155.0,
+     "win": false
+    },
+    {
+     "wk": 5,
+     "pts": 127.0,
+     "opp": 4,
+     "oppPts": 152.5,
+     "win": false
+    },
+    {
+     "wk": 6,
+     "pts": 177.8,
+     "opp": 3,
+     "oppPts": 100.2,
+     "win": true
+    },
+    {
+     "wk": 7,
+     "pts": 151.3,
+     "opp": 6,
+     "oppPts": 89.3,
+     "win": true
+    },
+    {
+     "wk": 8,
+     "pts": 146.1,
+     "opp": 5,
+     "oppPts": 85.0,
+     "win": true
+    },
+    {
+     "wk": 9,
+     "pts": 117.5,
+     "opp": 7,
+     "oppPts": 159.9,
+     "win": false
+    },
+    {
+     "wk": 10,
+     "pts": 189.4,
+     "opp": 8,
+     "oppPts": 125.4,
+     "win": true
+    },
+    {
+     "wk": 11,
+     "pts": 129.7,
+     "opp": 10,
+     "oppPts": 113.2,
+     "win": true
+    }
+   ],
+   "trans": {
+    "acquisitions": 11,
+    "drops": 10,
+    "trades": 0,
+    "moveToActive": 31
+   },
+   "startPts": 1035.7,
+   "benchPts": 338.4,
+   "lastYearStarterPts": 2018.3,
+   "valueTotal": -26.7,
+   "starters": {
+    "QB": {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "proj": 140.2
+    },
+    "RB1": {
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "proj": 137.2
+    },
+    "RB2": {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "proj": 117.3
+    },
+    "WR1": {
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "proj": 125.5
+    },
+    "WR2": {
+     "name": "Chris Olave",
+     "pos": "WR",
+     "proj": 104.2
+    },
+    "TE": {
+     "name": "George Kittle",
+     "pos": "TE",
+     "proj": 93.8
+    },
+    "OP": {
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "proj": 123.2
+    },
+    "FLEX": {
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "proj": 112.9
+    },
+    "K": {
+     "name": "Tyler Bass",
+     "pos": "K",
+     "proj": 81.4
+    }
+   },
+   "steals": [
+    {
+     "name": "George Kittle",
+     "pos": "TE",
+     "pick": 92,
+     "round": 10,
+     "adp": 49.5,
+     "value": 42.5,
+     "proj": 93.8
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "pick": 69,
+     "round": 7,
+     "adp": 58.1,
+     "value": 10.9,
+     "proj": 112.9
+    },
+    {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "pick": 89,
+     "round": 9,
+     "adp": 78.4,
+     "value": 10.6,
+     "proj": 117.3
+    }
+   ],
+   "reaches": [
+    {
+     "name": "TreVeyon Henderson",
+     "pos": "RB",
+     "pick": 72,
+     "round": 8,
+     "adp": 125.2,
+     "value": -53.2,
+     "proj": 0.0
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "pick": 113,
+     "round": 12,
+     "adp": 139.6,
+     "value": -26.6,
+     "proj": 78.1
+    },
+    {
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "pick": 132,
+     "round": 14,
+     "adp": 150.3,
+     "value": -18.3,
+     "proj": 65.6
+    }
+   ],
+   "posCounts": {
+    "RB": 5,
+    "WR": 7,
+    "QB": 3,
+    "TE": 1,
+    "K": 1
+   },
+   "questionable": [
+    "Bhayshul Tuten",
+    "TreVeyon Henderson",
+    "Jakobi Meyers"
+   ],
+   "rookies": [],
+   "qbs": [
+    {
+     "name": "Kirk Cousins",
+     "proj": 140.2,
+     "last": 123.7,
+     "round": null
+    },
+    {
+     "name": "Matthew Stafford",
+     "proj": 123.2,
+     "last": 460.1,
+     "round": 4
+    },
+    {
+     "name": "Aaron Rodgers",
+     "proj": 0.0,
+     "last": 285.2,
+     "round": null
+    }
+   ],
+   "firstPick": {
+    "name": "Christian McCaffrey",
+    "pos": "RB",
+    "pick": 9
+   },
+   "kickerRound": null,
+   "history": {
+    "2025": {
+     "id": 11,
+     "name": "Colorado Kool-aid",
+     "w": 5,
+     "l": 9,
+     "pf": 1801.9,
+     "pa": 1967.7,
+     "seed": 8,
+     "rank": 10,
+     "acq": 14,
+     "trades": 0
+    },
+    "2024": {
+     "id": 11,
+     "name": "Butt crack face mask",
+     "w": 10,
+     "l": 4,
+     "pf": 1792.0,
+     "pa": 1667.7,
+     "seed": 1,
+     "rank": 2,
+     "acq": 17,
+     "trades": 0
+    }
+   },
+   "roster": [
+    {
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SF",
+     "proj": 137.2,
+     "last": 416.6,
+     "adp": 6.7,
+     "pick": 9,
+     "round": 1,
+     "value": 2.3,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "proj": 125.5,
+     "last": 324.0,
+     "adp": 9.0,
+     "pick": 12,
+     "round": 2,
+     "value": 3.0,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Chris Olave",
+     "pos": "WR",
+     "team": "NO",
+     "proj": 104.2,
+     "last": 266.0,
+     "adp": 34.1,
+     "pick": 29,
+     "round": 3,
+     "value": -5.1,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "team": "LAR",
+     "proj": 123.2,
+     "last": 460.1,
+     "adp": 136.2,
+     "pick": 32,
+     "round": 4,
+     "value": -104.2,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "team": "PHI",
+     "proj": 90.0,
+     "last": 201.8,
+     "adp": 63.1,
+     "pick": 52,
+     "round": 6,
+     "value": -11.1,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "team": "JAX",
+     "proj": 112.9,
+     "last": 86.6,
+     "adp": 58.1,
+     "pick": 69,
+     "round": 7,
+     "value": 10.9,
+     "injury": "QUESTIONABLE",
+     "starter": true
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "pos": "RB",
+     "team": "NE",
+     "proj": 0.0,
+     "last": 204.2,
+     "adp": 125.2,
+     "pick": 72,
+     "round": 8,
+     "value": -53.2,
+     "injury": "INJURY_RESERVE",
+     "starter": false
+    },
+    {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "team": "TEN",
+     "proj": 117.3,
+     "last": 179.8,
+     "adp": 78.4,
+     "pick": 89,
+     "round": 9,
+     "value": 10.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "George Kittle",
+     "pos": "TE",
+     "team": "SF",
+     "proj": 93.8,
+     "last": 161.5,
+     "adp": 49.5,
+     "pick": 92,
+     "round": 10,
+     "value": 42.5,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "team": "JAX",
+     "proj": 78.1,
+     "last": 173.8,
+     "adp": 139.6,
+     "pick": 113,
+     "round": 12,
+     "value": -26.6,
+     "injury": "QUESTIONABLE",
+     "starter": false
+    },
+    {
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "team": "CAR",
+     "proj": 65.6,
+     "last": 88.4,
+     "adp": 150.3,
+     "pick": 132,
+     "round": 14,
+     "value": -18.3,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "proj": 140.2,
+     "last": 123.7,
+     "adp": 153.6,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Aaron Rodgers",
+     "pos": "QB",
+     "team": "FA",
+     "proj": 0.0,
+     "last": 285.2,
+     "adp": 167.9,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "team": "LV",
+     "proj": 50.3,
+     "last": 161.7,
+     "adp": 166.6,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Tyler Bass",
+     "pos": "K",
+     "team": "BUF",
+     "proj": 81.4,
+     "last": 0.0,
+     "adp": 132.9,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Audric Estime",
+     "pos": "RB",
+     "team": "NO",
+     "proj": 0.0,
+     "last": 48.1,
+     "adp": 169.9,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Mack Hollins",
+     "pos": "WR",
+     "team": "NE",
+     "proj": 54.4,
+     "last": 113.4,
+     "adp": 169.8,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    }
+   ],
+   "score": 0.566,
    "modelRank": 4,
    "modelGrade": "A-",
-   "standing": 2
+   "standing": 4
   },
   {
    "id": 6,
@@ -2001,10 +2044,10 @@
    },
    "draftSlot": 5,
    "record": {
-    "w": 7,
+    "w": 8,
     "l": 3,
-    "pf": 1289.8,
-    "pa": 1281.5
+    "pf": 1420.0,
+    "pa": 1409.3
    },
    "weekly": [
     {
@@ -2076,63 +2119,70 @@
      "opp": 4,
      "oppPts": 92.6,
      "win": true
+    },
+    {
+     "wk": 11,
+     "pts": 130.2,
+     "opp": 3,
+     "oppPts": 127.8,
+     "win": true
     }
    ],
    "trans": {
-    "acquisitions": 20,
-    "drops": 20,
+    "acquisitions": 22,
+    "drops": 22,
     "trades": 0,
-    "moveToActive": 40
+    "moveToActive": 47
    },
-   "startPts": 1132.8,
-   "benchPts": 407.9,
-   "lastYearStarterPts": 1265.7,
-   "valueTotal": -43.4,
+   "startPts": 1007.1,
+   "benchPts": 436.6,
+   "lastYearStarterPts": 1435.5,
+   "valueTotal": -105.3,
    "starters": {
     "QB": {
      "name": "Brock Purdy",
      "pos": "QB",
-     "proj": 186.5
+     "proj": 175.8
     },
     "RB1": {
      "name": "Kenneth Walker III",
      "pos": "RB",
-     "proj": 189.0
+     "proj": 142.5
     },
     "RB2": {
      "name": "Zach Charbonnet",
      "pos": "RB",
-     "proj": 92.9
+     "proj": 91.7
     },
     "WR1": {
      "name": "Justin Jefferson",
      "pos": "WR",
-     "proj": 158.4
+     "proj": 135.3
     },
     "WR2": {
      "name": "Tetairoa McMillan",
      "pos": "WR",
-     "proj": 105.2
+     "proj": 97.1
     },
     "TE": {
      "name": "T.J. Hockenson",
      "pos": "TE",
-     "proj": 92.9
+     "proj": 73.9
     },
     "OP": {
      "name": "Fernando Mendoza",
      "pos": "QB",
-     "proj": 132.6
+     "proj": 131.4
     },
     "FLEX": {
-     "name": "Jordyn Tyson",
-     "pos": "WR",
-     "proj": 91.7
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "proj": 84.8
     },
     "K": {
      "name": "Will Reichard",
      "pos": "K",
-     "proj": 83.6
+     "proj": 74.6
     }
    },
    "steals": [
@@ -2141,56 +2191,56 @@
      "pos": "K",
      "pick": 159,
      "round": 16,
-     "adp": 128.5,
-     "value": 30.5,
-     "proj": 83.6
+     "adp": 124.6,
+     "value": 34.4,
+     "proj": 74.6
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "pick": 146,
+     "round": 15,
+     "adp": 130.2,
+     "value": 15.8,
+     "proj": 73.9
     },
     {
      "name": "Kenneth Walker III",
      "pos": "RB",
      "pick": 25,
      "round": 3,
-     "adp": 11.9,
-     "value": 13.1,
-     "proj": 189.0
-    },
-    {
-     "name": "Denzel Boston",
-     "pos": "WR",
-     "pick": 156,
-     "round": 16,
-     "adp": 147.8,
-     "value": 8.2,
-     "proj": 82.5
+     "adp": 16.9,
+     "value": 8.1,
+     "proj": 142.5
     }
    ],
    "reaches": [
+    {
+     "name": "De'Zhaun Stribling",
+     "pos": "WR",
+     "pick": 117,
+     "round": 12,
+     "adp": 160.7,
+     "value": -43.7,
+     "proj": 0.0
+    },
     {
      "name": "Jordan Mason",
      "pos": "RB",
      "pick": 134,
      "round": 14,
-     "adp": 160.1,
-     "value": -26.1,
-     "proj": 80.6
-    },
-    {
-     "name": "Breece Hall",
-     "pos": "RB",
-     "pick": 36,
-     "round": 4,
-     "adp": 58.9,
-     "value": -22.9,
-     "proj": 88.7
+     "adp": 161.7,
+     "value": -27.7,
+     "proj": 70.8
     },
     {
      "name": "Zach Charbonnet",
      "pos": "RB",
      "pick": 116,
      "round": 12,
-     "adp": 136.3,
-     "value": -20.3,
-     "proj": 92.9
+     "adp": 141.6,
+     "value": -25.6,
+     "proj": 91.7
     }
    ],
    "posCounts": {
@@ -2203,25 +2253,35 @@
    "questionable": [
     "Lamar Jackson",
     "Kenneth Walker III",
-    "Kyler Murray",
-    "T.J. Hockenson"
+    "Brock Purdy",
+    "Tetairoa McMillan",
+    "Harold Fannin Jr.",
+    "Denzel Boston",
+    "De'Zhaun Stribling"
    ],
    "rookies": [
     "Denzel Boston",
     "Jordyn Tyson",
-    "Fernando Mendoza"
+    "Fernando Mendoza",
+    "De'Zhaun Stribling"
    ],
    "qbs": [
     {
      "name": "Brock Purdy",
-     "proj": 186.5,
+     "proj": 175.8,
      "last": 210.7,
      "round": 5
     },
     {
      "name": "Fernando Mendoza",
-     "proj": 132.6,
+     "proj": 131.4,
      "last": null,
+     "round": null
+    },
+    {
+     "name": "Mason Rudolph",
+     "proj": 128.6,
+     "last": 14.6,
      "round": null
     },
     {
@@ -2229,12 +2289,6 @@
      "proj": 0.0,
      "last": 255.9,
      "round": 1
-    },
-    {
-     "name": "Kyler Murray",
-     "proj": 0.0,
-     "last": 90.3,
-     "round": 8
     }
    ],
    "firstPick": {
@@ -2276,10 +2330,10 @@
      "team": "BAL",
      "proj": 0.0,
      "last": 255.9,
-     "adp": 78.8,
+     "adp": 80.7,
      "pick": 5,
      "round": 1,
-     "value": -73.8,
+     "value": -75.7,
      "injury": "INJURY_RESERVE",
      "starter": false
     },
@@ -2287,12 +2341,12 @@
      "name": "Justin Jefferson",
      "pos": "WR",
      "team": "MIN",
-     "proj": 158.4,
+     "proj": 135.3,
      "last": 201.5,
-     "adp": 13.9,
+     "adp": 13.4,
      "pick": 16,
      "round": 2,
-     "value": 2.1,
+     "value": 2.6,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2300,25 +2354,25 @@
      "name": "Kenneth Walker III",
      "pos": "RB",
      "team": "KC",
-     "proj": 189.0,
+     "proj": 142.5,
      "last": 191.9,
-     "adp": 11.9,
+     "adp": 16.9,
      "pick": 25,
      "round": 3,
-     "value": 13.1,
-     "injury": "QUESTIONABLE",
+     "value": 8.1,
+     "injury": "OUT",
      "starter": true
     },
     {
      "name": "Breece Hall",
      "pos": "RB",
      "team": "NYJ",
-     "proj": 88.7,
+     "proj": 81.8,
      "last": 205.5,
-     "adp": 58.9,
+     "adp": 60.6,
      "pick": 36,
      "round": 4,
-     "value": -22.9,
+     "value": -24.6,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -2326,26 +2380,26 @@
      "name": "Brock Purdy",
      "pos": "QB",
      "team": "SF",
-     "proj": 186.5,
+     "proj": 175.8,
      "last": 210.7,
-     "adp": 54.7,
+     "adp": 52.5,
      "pick": 45,
      "round": 5,
-     "value": -9.7,
-     "injury": "ACTIVE",
+     "value": -7.5,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
      "name": "Tetairoa McMillan",
      "pos": "WR",
      "team": "CAR",
-     "proj": 105.2,
+     "proj": 97.1,
      "last": 209.4,
-     "adp": 50.8,
+     "adp": 58.6,
      "pick": 56,
      "round": 6,
-     "value": 5.2,
-     "injury": "ACTIVE",
+     "value": -2.6,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
@@ -2354,62 +2408,62 @@
      "team": "CLE",
      "proj": 84.8,
      "last": 169.8,
-     "adp": 80.3,
+     "adp": 82.8,
      "pick": 65,
      "round": 7,
-     "value": -15.3,
+     "value": -17.8,
      "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Kyler Murray",
-     "pos": "QB",
-     "team": "MIN",
-     "proj": 0.0,
-     "last": 90.3,
-     "adp": 158.8,
-     "pick": 74,
-     "round": 8,
-     "value": -84.8,
-     "injury": "OUT",
-     "starter": false
+     "starter": true
     },
     {
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "team": "CLE",
-     "proj": 71.3,
+     "proj": 71.5,
      "last": 184.4,
-     "adp": 90.3,
+     "adp": 86.7,
      "pick": 85,
      "round": 9,
-     "value": -5.3,
-     "injury": "ACTIVE",
+     "value": -1.7,
+     "injury": "QUESTIONABLE",
      "starter": false
     },
     {
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
-     "proj": 92.9,
+     "proj": 91.7,
      "last": 181.4,
-     "adp": 136.3,
+     "adp": 141.6,
      "pick": 116,
      "round": 12,
-     "value": -20.3,
+     "value": -25.6,
      "injury": "ACTIVE",
      "starter": true
+    },
+    {
+     "name": "De'Zhaun Stribling",
+     "pos": "WR",
+     "team": "SF",
+     "proj": 0.0,
+     "last": null,
+     "adp": 160.7,
+     "pick": 117,
+     "round": 12,
+     "value": -43.7,
+     "injury": "INJURY_RESERVE",
+     "starter": false
     },
     {
      "name": "Jordan Mason",
      "pos": "RB",
      "team": "MIN",
-     "proj": 80.6,
+     "proj": 70.8,
      "last": 126.9,
-     "adp": 160.1,
+     "adp": 161.7,
      "pick": 134,
      "round": 14,
-     "value": -26.1,
+     "value": -27.7,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -2417,38 +2471,38 @@
      "name": "T.J. Hockenson",
      "pos": "TE",
      "team": "MIN",
-     "proj": 92.9,
+     "proj": 73.9,
      "last": 112.8,
-     "adp": 140.3,
+     "adp": 130.2,
      "pick": 146,
      "round": 15,
-     "value": 5.7,
-     "injury": "QUESTIONABLE",
+     "value": 15.8,
+     "injury": "ACTIVE",
      "starter": true
     },
     {
      "name": "Denzel Boston",
      "pos": "WR",
      "team": "CLE",
-     "proj": 82.5,
+     "proj": 82.6,
      "last": null,
-     "adp": 147.8,
+     "adp": 156.6,
      "pick": 156,
      "round": 16,
-     "value": 8.2,
-     "injury": "ACTIVE",
+     "value": -0.6,
+     "injury": "QUESTIONABLE",
      "starter": false
     },
     {
      "name": "Will Reichard",
      "pos": "K",
      "team": "MIN",
-     "proj": 83.6,
+     "proj": 74.6,
      "last": 158.0,
-     "adp": 128.5,
+     "adp": 124.6,
      "pick": 159,
      "round": 16,
-     "value": 30.5,
+     "value": 34.4,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2456,22 +2510,22 @@
      "name": "Jordyn Tyson",
      "pos": "WR",
      "team": "NO",
-     "proj": 91.7,
+     "proj": 72.1,
      "last": null,
-     "adp": 156.0,
+     "adp": 149.3,
      "pick": null,
      "round": null,
      "value": null,
      "injury": "ACTIVE",
-     "starter": true
+     "starter": false
     },
     {
      "name": "Fernando Mendoza",
      "pos": "QB",
      "team": "LV",
-     "proj": 132.6,
+     "proj": 131.4,
      "last": null,
-     "adp": 164.6,
+     "adp": 162.3,
      "pick": null,
      "round": null,
      "value": null,
@@ -2479,12 +2533,12 @@
      "starter": true
     },
     {
-     "name": "Tutu Atwell",
-     "pos": "WR",
-     "team": "LAR",
-     "proj": 45.3,
-     "last": 31.2,
-     "adp": 169.5,
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "team": "PIT",
+     "proj": 128.6,
+     "last": 14.6,
+     "adp": 169.9,
      "pick": null,
      "round": null,
      "value": null,
@@ -2492,7 +2546,7 @@
      "starter": false
     }
    ],
-   "score": 0.328,
+   "score": 0.468,
    "modelRank": 5,
    "modelGrade": "A-",
    "standing": 3
@@ -2510,10 +2564,10 @@
    },
    "draftSlot": 3,
    "record": {
-    "w": 5,
+    "w": 6,
     "l": 5,
-    "pf": 1171.0,
-    "pa": 1320.6
+    "pf": 1321.4,
+    "pa": 1418.5
    },
    "weekly": [
     {
@@ -2585,63 +2639,70 @@
      "opp": 2,
      "oppPts": 183.6,
      "win": false
+    },
+    {
+     "wk": 11,
+     "pts": 150.4,
+     "opp": 4,
+     "oppPts": 97.9,
+     "win": true
     }
    ],
    "trans": {
-    "acquisitions": 12,
-    "drops": 11,
+    "acquisitions": 13,
+    "drops": 12,
     "trades": 1,
-    "moveToActive": 35
+    "moveToActive": 39
    },
-   "startPts": 1055.7,
-   "benchPts": 453.5,
+   "startPts": 930.2,
+   "benchPts": 442.1,
    "lastYearStarterPts": 1820.3,
-   "valueTotal": -109.0,
+   "valueTotal": -108.1,
    "starters": {
     "QB": {
      "name": "Bo Nix",
      "pos": "QB",
-     "proj": 171.1
+     "proj": 147.7
     },
     "RB1": {
      "name": "Bijan Robinson",
      "pos": "RB",
-     "proj": 134.7
+     "proj": 136.5
     },
     "RB2": {
      "name": "Javonte Williams",
      "pos": "RB",
-     "proj": 112.9
+     "proj": 90.0
     },
     "WR1": {
      "name": "Malik Nabers",
      "pos": "WR",
-     "proj": 128.7
+     "proj": 113.6
     },
     "WR2": {
-     "name": "Stefon Diggs",
+     "name": "Carnell Tate",
      "pos": "WR",
-     "proj": 105.8
+     "proj": 89.5
     },
     "TE": {
      "name": "Travis Kelce",
      "pos": "TE",
-     "proj": 89.2
+     "proj": 86.4
     },
     "OP": {
      "name": "Cam Ward",
      "pos": "QB",
-     "proj": 135.9
+     "proj": 121.7
     },
     "FLEX": {
-     "name": "Carnell Tate",
+     "name": "Stefon Diggs",
      "pos": "WR",
-     "proj": 104.8
+     "proj": 85.6
     },
     "K": {
      "name": "Brandon Aubrey",
      "pos": "K",
-     "proj": 72.6
+     "proj": 59.2
     }
    },
    "steals": [
@@ -2650,18 +2711,18 @@
      "pos": "K",
      "pick": 123,
      "round": 13,
-     "adp": 91.0,
-     "value": 32.0,
-     "proj": 72.6
+     "adp": 85.7,
+     "value": 37.3,
+     "proj": 59.2
     },
     {
      "name": "Travis Kelce",
      "pos": "TE",
      "pick": 118,
      "round": 12,
-     "adp": 90.0,
-     "value": 28.0,
-     "proj": 89.2
+     "adp": 82.1,
+     "value": 35.9,
+     "proj": 86.4
     },
     {
      "name": "Malik Nabers",
@@ -2670,7 +2731,7 @@
      "round": 4,
      "adp": 31.4,
      "value": 6.6,
-     "proj": 128.7
+     "proj": 113.6
     }
    ],
    "reaches": [
@@ -2679,27 +2740,27 @@
      "pos": "RB",
      "pick": 98,
      "round": 10,
-     "adp": 131.6,
-     "value": -33.6,
-     "proj": 75.3
+     "adp": 130.5,
+     "value": -32.5,
+     "proj": 64.5
     },
     {
      "name": "Carnell Tate",
      "pos": "WR",
      "pick": 77,
      "round": 8,
-     "adp": 108.7,
-     "value": -31.7,
-     "proj": 104.8
+     "adp": 104.7,
+     "value": -27.7,
+     "proj": 89.5
     },
     {
-     "name": "Omarion Hampton",
-     "pos": "RB",
-     "pick": 23,
-     "round": 3,
-     "adp": 49.7,
-     "value": -26.7,
-     "proj": 80.2
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "pick": 63,
+     "round": 7,
+     "adp": 90.2,
+     "value": -27.2,
+     "proj": 76.5
     }
    ],
    "posCounts": {
@@ -2710,9 +2771,8 @@
     "K": 1
    },
    "questionable": [
-    "Baker Mayfield",
-    "Romeo Doubs",
-    "Carnell Tate"
+    "Stefon Diggs",
+    "Romeo Doubs"
    ],
    "rookies": [
     "Carnell Tate"
@@ -2720,26 +2780,26 @@
    "qbs": [
     {
      "name": "Bo Nix",
-     "proj": 171.1,
+     "proj": 147.7,
      "last": 360.6,
      "round": 5
     },
     {
      "name": "Cam Ward",
-     "proj": 135.9,
+     "proj": 121.7,
      "last": 210.9,
      "round": null
     },
     {
      "name": "Baker Mayfield",
-     "proj": 124.1,
+     "proj": 114.1,
      "last": 324.2,
      "round": 8
     },
     {
-     "name": "Drew Lock",
-     "proj": 0.0,
-     "last": -0.5,
+     "name": "Joe Milton",
+     "proj": 91.5,
+     "last": 6.0,
      "round": null
     }
    ],
@@ -2780,12 +2840,12 @@
      "name": "Bijan Robinson",
      "pos": "RB",
      "team": "ATL",
-     "proj": 134.7,
+     "proj": 136.5,
      "last": 364.8,
-     "adp": 4.7,
+     "adp": 4.9,
      "pick": 3,
      "round": 1,
-     "value": -1.7,
+     "value": -1.9,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2793,12 +2853,12 @@
      "name": "Omarion Hampton",
      "pos": "RB",
      "team": "LAC",
-     "proj": 80.2,
+     "proj": 80.7,
      "last": 135.7,
-     "adp": 49.7,
+     "adp": 46.1,
      "pick": 23,
      "round": 3,
-     "value": -26.7,
+     "value": -23.1,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -2806,12 +2866,12 @@
      "name": "Javonte Williams",
      "pos": "RB",
      "team": "DAL",
-     "proj": 112.9,
+     "proj": 90.0,
      "last": 238.8,
-     "adp": 33.6,
+     "adp": 34.0,
      "pick": 37,
      "round": 4,
-     "value": 3.4,
+     "value": 3.0,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2819,7 +2879,7 @@
      "name": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
-     "proj": 128.7,
+     "proj": 113.6,
      "last": 57.1,
      "adp": 31.4,
      "pick": 38,
@@ -2832,12 +2892,12 @@
      "name": "Bo Nix",
      "pos": "QB",
      "team": "DEN",
-     "proj": 171.1,
+     "proj": 147.7,
      "last": 360.6,
-     "adp": 132.0,
+     "adp": 124.6,
      "pick": 43,
      "round": 5,
-     "value": -89.0,
+     "value": -81.6,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2845,12 +2905,12 @@
      "name": "Sam LaPorta",
      "pos": "TE",
      "team": "DET",
-     "proj": 81.7,
+     "proj": 76.5,
      "last": 106.9,
-     "adp": 88.5,
+     "adp": 90.2,
      "pick": 63,
      "round": 7,
-     "value": -25.5,
+     "value": -27.2,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -2858,51 +2918,51 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "team": "TEN",
-     "proj": 104.8,
+     "proj": 89.5,
      "last": null,
-     "adp": 108.7,
+     "adp": 104.7,
      "pick": 77,
      "round": 8,
-     "value": -31.7,
-     "injury": "QUESTIONABLE",
+     "value": -27.7,
+     "injury": "ACTIVE",
      "starter": true
     },
     {
      "name": "Baker Mayfield",
      "pos": "QB",
      "team": "TB",
-     "proj": 124.1,
+     "proj": 114.1,
      "last": 324.2,
-     "adp": 166.4,
+     "adp": 166.5,
      "pick": 78,
      "round": 8,
-     "value": -88.4,
-     "injury": "QUESTIONABLE",
+     "value": -88.5,
+     "injury": "ACTIVE",
      "starter": false
     },
     {
      "name": "Stefon Diggs",
      "pos": "WR",
      "team": "WSH",
-     "proj": 105.8,
+     "proj": 85.6,
      "last": 210.3,
-     "adp": 104.4,
+     "adp": 106.0,
      "pick": 83,
      "round": 9,
-     "value": -21.4,
-     "injury": "ACTIVE",
+     "value": -23.0,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
      "name": "Aaron Jones Sr.",
      "pos": "RB",
      "team": "MIN",
-     "proj": 75.3,
+     "proj": 64.5,
      "last": 116.7,
-     "adp": 131.6,
+     "adp": 130.5,
      "pick": 98,
      "round": 10,
-     "value": -33.6,
+     "value": -32.5,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -2910,12 +2970,12 @@
      "name": "DK Metcalf",
      "pos": "WR",
      "team": "PIT",
-     "proj": 92.2,
+     "proj": 79.3,
      "last": 187.2,
-     "adp": 109.4,
+     "adp": 121.2,
      "pick": 103,
      "round": 11,
-     "value": -6.4,
+     "value": -18.2,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -2923,12 +2983,12 @@
      "name": "Travis Kelce",
      "pos": "TE",
      "team": "KC",
-     "proj": 89.2,
+     "proj": 86.4,
      "last": 193.2,
-     "adp": 90.0,
+     "adp": 82.1,
      "pick": 118,
      "round": 12,
-     "value": 28.0,
+     "value": 35.9,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2936,12 +2996,12 @@
      "name": "Brandon Aubrey",
      "pos": "K",
      "team": "DAL",
-     "proj": 72.6,
+     "proj": 59.2,
      "last": 184.6,
-     "adp": 91.0,
+     "adp": 85.7,
      "pick": 123,
      "round": 13,
-     "value": 32.0,
+     "value": 37.3,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -2951,33 +3011,20 @@
      "team": "NE",
      "proj": 0.0,
      "last": 165.4,
-     "adp": 163.8,
+     "adp": 163.3,
      "pick": 138,
      "round": 14,
-     "value": -25.8,
+     "value": -25.3,
      "injury": "INJURY_RESERVE",
-     "starter": false
-    },
-    {
-     "name": "Drew Lock",
-     "pos": "QB",
-     "team": "SEA",
-     "proj": 0.0,
-     "last": -0.5,
-     "adp": 169.5,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
      "starter": false
     },
     {
      "name": "Tank Dell",
      "pos": "WR",
      "team": "HOU",
-     "proj": 62.2,
+     "proj": 59.8,
      "last": 0.0,
-     "adp": 151.1,
+     "adp": 160.1,
      "pick": null,
      "round": null,
      "value": null,
@@ -2988,517 +3035,33 @@
      "name": "Cam Ward",
      "pos": "QB",
      "team": "TEN",
-     "proj": 135.9,
+     "proj": 121.7,
      "last": 210.9,
-     "adp": 168.7,
+     "adp": 167.5,
      "pick": null,
      "round": null,
      "value": null,
      "injury": "ACTIVE",
      "starter": true
-    }
-   ],
-   "score": -0.278,
-   "modelRank": 6,
-   "modelGrade": "B-",
-   "standing": 7
-  },
-  {
-   "id": 4,
-   "name": "Coke Drinkers",
-   "abbrev": "CDs",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/771896d0-8b9a-11f0-b1c3-bf61c28fbeb9",
-   "manager": {
-    "first": "Nicky",
-    "last": "Wilson",
-    "nick": "Nokia Wolson",
-    "notes": "7-7 in 2025, 5 seed, made the playoffs with FIVE waiver moves all year. Was 'Beginner's Luck' in 2024 (9th). Drafted two kickers in 2026."
-   },
-   "draftSlot": 8,
-   "record": {
-    "w": 6,
-    "l": 4,
-    "pf": 1386.3,
-    "pa": 1189.5
-   },
-   "weekly": [
-    {
-     "wk": 1,
-     "pts": 153.0,
-     "opp": 6,
-     "oppPts": 160.6,
-     "win": false
     },
     {
-     "wk": 2,
-     "pts": 72.1,
-     "opp": 5,
-     "oppPts": 121.4,
-     "win": false
-    },
-    {
-     "wk": 3,
-     "pts": 144.3,
-     "opp": 7,
-     "oppPts": 148.1,
-     "win": false
-    },
-    {
-     "wk": 4,
-     "pts": 135.8,
-     "opp": 8,
-     "oppPts": 101.9,
-     "win": true
-    },
-    {
-     "wk": 5,
-     "pts": 152.5,
-     "opp": 11,
-     "oppPts": 127.0,
-     "win": true
-    },
-    {
-     "wk": 6,
-     "pts": 144.7,
-     "opp": 1,
-     "oppPts": 81.7,
-     "win": true
-    },
-    {
-     "wk": 7,
-     "pts": 167.0,
-     "opp": 2,
-     "oppPts": 121.0,
-     "win": true
-    },
-    {
-     "wk": 8,
-     "pts": 181.0,
-     "opp": 10,
-     "oppPts": 79.0,
-     "win": true
-    },
-    {
-     "wk": 9,
-     "pts": 143.3,
-     "opp": 3,
-     "oppPts": 114.7,
-     "win": true
-    },
-    {
-     "wk": 10,
-     "pts": 92.6,
-     "opp": 6,
-     "oppPts": 134.1,
-     "win": false
-    }
-   ],
-   "trans": {
-    "acquisitions": 8,
-    "drops": 7,
-    "trades": 1,
-    "moveToActive": 66
-   },
-   "startPts": 1056.7,
-   "benchPts": 385.9,
-   "lastYearStarterPts": 2168.2,
-   "valueTotal": -46.1,
-   "starters": {
-    "QB": {
-     "name": "Trevor Lawrence",
+     "name": "Joe Milton",
      "pos": "QB",
-     "proj": 210.6
-    },
-    "RB1": {
-     "name": "Travis Etienne Jr.",
-     "pos": "RB",
-     "proj": 92.2
-    },
-    "RB2": {
-     "name": "Kenny Gainwell",
-     "pos": "RB",
-     "proj": 73.4
-    },
-    "WR1": {
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "proj": 131.1
-    },
-    "WR2": {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "proj": 124.1
-    },
-    "TE": {
-     "name": "Trey McBride",
-     "pos": "TE",
-     "proj": 104.6
-    },
-    "OP": {
-     "name": "Caleb Williams",
-     "pos": "QB",
-     "proj": 157.9
-    },
-    "FLEX": {
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "proj": 88.0
-    },
-    "K": {
-     "name": "Cameron Dicker",
-     "pos": "K",
-     "proj": 74.8
-    }
-   },
-   "steals": [
-    {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "pick": 108,
-     "round": 11,
-     "adp": 52.7,
-     "value": 55.3,
-     "proj": 124.1
-    },
-    {
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "pick": 68,
-     "round": 7,
-     "adp": 30.0,
-     "value": 38.0,
-     "proj": 131.1
-    },
-    {
-     "name": "Jason Myers",
-     "pos": "K",
-     "pick": 148,
-     "round": 15,
-     "adp": 132.8,
-     "value": 15.2,
-     "proj": 54.0
-    }
-   ],
-   "reaches": [
-    {
-     "name": "Kenny Gainwell",
-     "pos": "RB",
-     "pick": 93,
-     "round": 10,
-     "adp": 132.7,
-     "value": -39.7,
-     "proj": 73.4
-    },
-    {
-     "name": "Kyle Pitts Sr.",
-     "pos": "TE",
-     "pick": 73,
-     "round": 8,
-     "adp": 107.8,
-     "value": -34.8,
-     "proj": 59.9
-    },
-    {
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "pick": 67,
-     "round": 7,
-     "adp": 100.7,
-     "value": -33.7,
-     "proj": 88.0
-    }
-   ],
-   "posCounts": {
-    "WR": 6,
-    "QB": 3,
-    "TE": 2,
-    "RB": 4,
-    "K": 2
-   },
-   "questionable": [
-    "Puka Nacua",
-    "Geno Smith"
-   ],
-   "rookies": [],
-   "qbs": [
-    {
-     "name": "Trevor Lawrence",
-     "proj": 210.6,
-     "last": 396.9,
-     "round": 3
-    },
-    {
-     "name": "Caleb Williams",
-     "proj": 157.9,
-     "last": 387.5,
-     "round": 5
-    },
-    {
-     "name": "Geno Smith",
-     "proj": 117.9,
-     "last": 199.9,
-     "round": null
-    }
-   ],
-   "firstPick": {
-    "name": "Puka Nacua",
-    "pos": "WR",
-    "pick": 8
-   },
-   "kickerRound": 14,
-   "history": {
-    "2025": {
-     "id": 4,
-     "name": "Coke Drinkers",
-     "w": 7,
-     "l": 7,
-     "pf": 1907.5,
-     "pa": 1773.6,
-     "seed": 5,
-     "rank": 1,
-     "acq": 5,
-     "trades": 0
-    },
-    "2024": {
-     "id": 4,
-     "name": "Beginner's Luck",
-     "w": 6,
-     "l": 8,
-     "pf": 1644.3,
-     "pa": 1635.5,
-     "seed": 7,
-     "rank": 9,
-     "acq": 16,
-     "trades": 1
-    }
-   },
-   "roster": [
-    {
-     "name": "Puka Nacua",
-     "pos": "WR",
-     "team": "LAR",
-     "proj": 0.0,
-     "last": 373.0,
-     "adp": 24.3,
-     "pick": 8,
-     "round": 1,
-     "value": -16.3,
-     "injury": "INJURY_RESERVE",
-     "starter": false
-    },
-    {
-     "name": "Trevor Lawrence",
-     "pos": "QB",
-     "team": "JAX",
-     "proj": 210.6,
-     "last": 396.9,
-     "adp": 76.3,
-     "pick": 28,
-     "round": 3,
-     "value": -48.3,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Trey McBride",
-     "pos": "TE",
-     "team": "ARI",
-     "proj": 104.6,
-     "last": 315.9,
-     "adp": 20.6,
-     "pick": 33,
-     "round": 4,
-     "value": 12.4,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Caleb Williams",
-     "pos": "QB",
-     "team": "CHI",
-     "proj": 157.9,
-     "last": 387.5,
-     "adp": 84.2,
-     "pick": 48,
-     "round": 5,
-     "value": -36.2,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Travis Etienne Jr.",
-     "pos": "RB",
-     "team": "NO",
-     "proj": 92.2,
-     "last": 253.9,
-     "adp": 80.3,
-     "pick": 53,
-     "round": 6,
-     "value": -27.3,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "team": "CHI",
-     "proj": 88.0,
-     "last": 146.1,
-     "adp": 100.7,
-     "pick": 67,
-     "round": 7,
-     "value": -33.7,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "team": "CIN",
-     "proj": 131.1,
-     "last": 211.6,
-     "adp": 30.0,
-     "pick": 68,
-     "round": 7,
-     "value": 38.0,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Kyle Pitts Sr.",
-     "pos": "TE",
-     "team": "ATL",
-     "proj": 59.9,
-     "last": 210.8,
-     "adp": 107.8,
-     "pick": 73,
-     "round": 8,
-     "value": -34.8,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Kenny Gainwell",
-     "pos": "RB",
-     "team": "TB",
-     "proj": 73.4,
-     "last": 219.3,
-     "adp": 132.7,
-     "pick": 93,
-     "round": 10,
-     "value": -39.7,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "proj": 124.1,
-     "last": 70.0,
-     "adp": 52.7,
-     "pick": 108,
-     "round": 11,
-     "value": 55.3,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Rachaad White",
-     "pos": "RB",
-     "team": "WSH",
-     "proj": 62.0,
-     "last": 143.0,
-     "adp": 138.5,
-     "pick": 128,
-     "round": 13,
-     "value": -10.5,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Cameron Dicker",
-     "pos": "K",
-     "team": "LAC",
-     "proj": 74.8,
-     "last": 167.0,
-     "adp": 132.1,
-     "pick": 133,
-     "round": 14,
-     "value": 0.9,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Jason Myers",
-     "pos": "K",
-     "team": "SEA",
-     "proj": 54.0,
-     "last": 195.0,
-     "adp": 132.8,
-     "pick": 148,
-     "round": 15,
-     "value": 15.2,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Khalil Shakir",
-     "pos": "WR",
-     "team": "BUF",
-     "proj": 74.0,
-     "last": 164.4,
-     "adp": 144.4,
-     "pick": 153,
-     "round": 16,
-     "value": 8.6,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Geno Smith",
-     "pos": "QB",
-     "team": "NYJ",
-     "proj": 117.9,
-     "last": 199.9,
+     "team": "PHI",
+     "proj": 91.5,
+     "last": 6.0,
      "adp": 169.4,
      "pick": null,
      "round": null,
      "value": null,
-     "injury": "QUESTIONABLE",
-     "starter": false
-    },
-    {
-     "name": "Devin Singletary",
-     "pos": "RB",
-     "team": "NYG",
-     "proj": 31.2,
-     "last": 108.8,
-     "adp": 169.5,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Adonai Mitchell",
-     "pos": "WR",
-     "team": "NYJ",
-     "proj": 72.1,
-     "last": 85.9,
-     "adp": 168.2,
-     "pick": null,
-     "round": null,
-     "value": null,
      "injury": "ACTIVE",
      "starter": false
     }
    ],
-   "score": -0.336,
-   "modelRank": 7,
-   "modelGrade": "B-",
-   "standing": 4
+   "score": -0.088,
+   "modelRank": 6,
+   "modelGrade": "B",
+   "standing": 6
   },
   {
    "id": 8,
@@ -3514,9 +3077,9 @@
    "draftSlot": 4,
    "record": {
     "w": 5,
-    "l": 5,
-    "pf": 1337.9,
-    "pa": 1339.6
+    "l": 6,
+    "pf": 1437.0,
+    "pa": 1501.6
    },
    "weekly": [
     {
@@ -3588,63 +3151,70 @@
      "opp": 11,
      "oppPts": 189.4,
      "win": false
+    },
+    {
+     "wk": 11,
+     "pts": 99.1,
+     "opp": 1,
+     "oppPts": 162.0,
+     "win": false
     }
    ],
    "trans": {
     "acquisitions": 13,
     "drops": 12,
     "trades": 1,
-    "moveToActive": 35
+    "moveToActive": 37
    },
-   "startPts": 1056.3,
-   "benchPts": 333.2,
-   "lastYearStarterPts": 2051.1,
-   "valueTotal": -113.2,
+   "startPts": 902.4,
+   "benchPts": 357.4,
+   "lastYearStarterPts": 2123.9,
+   "valueTotal": -117.5,
    "starters": {
     "QB": {
      "name": "Josh Allen",
      "pos": "QB",
-     "proj": 206.5
+     "proj": 167.6
     },
     "RB1": {
      "name": "Chase Brown",
      "pos": "RB",
-     "proj": 124.2
+     "proj": 108.2
     },
     "RB2": {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "proj": 119.5
+     "proj": 97.7
     },
     "WR1": {
-     "name": "Rashee Rice",
-     "pos": "WR",
-     "proj": 99.6
-    },
-    "WR2": {
      "name": "Garrett Wilson",
      "pos": "WR",
-     "proj": 95.0
+     "proj": 83.9
+    },
+    "WR2": {
+     "name": "Davante Adams",
+     "pos": "WR",
+     "proj": 81.1
     },
     "TE": {
      "name": "Chig Okonkwo",
      "pos": "TE",
-     "proj": 82.5
+     "proj": 64.1
     },
     "OP": {
      "name": "Jordan Love",
      "pos": "QB",
-     "proj": 151.5
+     "proj": 147.8
     },
     "FLEX": {
      "name": "Derrick Henry",
      "pos": "RB",
-     "proj": 96.0
+     "proj": 86.7
     },
     "K": {
      "name": "Ka'imi Fairbairn",
      "pos": "K",
-     "proj": 81.5
+     "proj": 65.3
     }
    },
    "steals": [
@@ -3653,27 +3223,27 @@
      "pos": "K",
      "pick": 144,
      "round": 15,
-     "adp": 118.1,
-     "value": 25.9,
-     "proj": 81.5
+     "adp": 121.9,
+     "value": 22.1,
+     "proj": 65.3
     },
     {
      "name": "Dalton Kincaid",
      "pos": "TE",
      "pick": 157,
      "round": 16,
-     "adp": 133.1,
-     "value": 23.9,
-     "proj": 68.0
+     "adp": 142.8,
+     "value": 14.2,
+     "proj": 61.0
     },
     {
      "name": "D'Andre Swift",
      "pos": "RB",
      "pick": 64,
      "round": 7,
-     "adp": 50.1,
-     "value": 13.9,
-     "proj": 119.5
+     "adp": 51.9,
+     "value": 12.1,
+     "proj": 97.7
     }
    ],
    "reaches": [
@@ -3682,27 +3252,27 @@
      "pos": "WR",
      "pick": 44,
      "round": 5,
-     "adp": 96.0,
-     "value": -52.0,
+     "adp": 98.8,
+     "value": -54.8,
      "proj": 80.3
-    },
-    {
-     "name": "Davante Adams",
-     "pos": "WR",
-     "pick": 57,
-     "round": 6,
-     "adp": 95.3,
-     "value": -38.3,
-     "proj": 0.0
     },
     {
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "pick": 131,
      "round": 14,
-     "adp": 168.7,
-     "value": -37.7,
-     "proj": 48.4
+     "adp": 168.6,
+     "value": -37.6,
+     "proj": 43.1
+    },
+    {
+     "name": "Davante Adams",
+     "pos": "WR",
+     "pick": 57,
+     "round": 6,
+     "adp": 91.9,
+     "value": -34.9,
+     "proj": 81.1
     }
    ],
    "posCounts": {
@@ -3713,8 +3283,9 @@
     "K": 1
    },
    "questionable": [
-    "Ladd McConkey",
-    "Davante Adams"
+    "Derrick Henry",
+    "Davante Adams",
+    "Dalton Kincaid"
    ],
    "rookies": [
     "Makai Lemon",
@@ -3723,19 +3294,19 @@
    "qbs": [
     {
      "name": "Josh Allen",
-     "proj": 206.5,
+     "proj": 167.6,
      "last": 417.9,
      "round": 1
     },
     {
      "name": "Jordan Love",
-     "proj": 151.5,
+     "proj": 147.8,
      "last": 288.9,
      "round": 11
     },
     {
      "name": "Jacoby Brissett",
-     "proj": 86.6,
+     "proj": 82.0,
      "last": 277.8,
      "round": null
     }
@@ -3777,12 +3348,12 @@
      "name": "Josh Allen",
      "pos": "QB",
      "team": "BUF",
-     "proj": 206.5,
+     "proj": 167.6,
      "last": 417.9,
-     "adp": 13.1,
+     "adp": 14.7,
      "pick": 4,
      "round": 1,
-     "value": -9.1,
+     "value": -10.7,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -3790,38 +3361,38 @@
      "name": "Derrick Henry",
      "pos": "RB",
      "team": "BAL",
-     "proj": 96.0,
+     "proj": 86.7,
      "last": 273.5,
-     "adp": 26.8,
+     "adp": 29.0,
      "pick": 17,
      "round": 2,
-     "value": -9.8,
-     "injury": "ACTIVE",
+     "value": -12.0,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
      "name": "Rashee Rice",
      "pos": "WR",
      "team": "KC",
-     "proj": 99.6,
+     "proj": 79.8,
      "last": 150.1,
-     "adp": 46.6,
+     "adp": 50.0,
      "pick": 18,
      "round": 2,
-     "value": -28.6,
+     "value": -32.0,
      "injury": "ACTIVE",
-     "starter": true
+     "starter": false
     },
     {
      "name": "Chase Brown",
      "pos": "RB",
      "team": "CIN",
-     "proj": 124.2,
+     "proj": 108.2,
      "last": 282.6,
-     "adp": 27.2,
+     "adp": 25.0,
      "pick": 24,
      "round": 3,
-     "value": -3.2,
+     "value": -1.0,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -3831,36 +3402,36 @@
      "team": "LAC",
      "proj": 80.3,
      "last": 180.9,
-     "adp": 96.0,
+     "adp": 98.8,
      "pick": 44,
      "round": 5,
-     "value": -52.0,
-     "injury": "QUESTIONABLE",
+     "value": -54.8,
+     "injury": "ACTIVE",
      "starter": false
     },
     {
      "name": "Davante Adams",
      "pos": "WR",
      "team": "LAR",
-     "proj": 0.0,
+     "proj": 81.1,
      "last": 222.9,
-     "adp": 95.3,
+     "adp": 91.9,
      "pick": 57,
      "round": 6,
-     "value": -38.3,
+     "value": -34.9,
      "injury": "INJURY_RESERVE",
-     "starter": false
+     "starter": true
     },
     {
      "name": "Garrett Wilson",
      "pos": "WR",
      "team": "NYJ",
-     "proj": 95.0,
+     "proj": 83.9,
      "last": 99.5,
-     "adp": 53.2,
+     "adp": 52.9,
      "pick": 58,
      "round": 6,
-     "value": 4.8,
+     "value": 5.1,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -3868,12 +3439,12 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
-     "proj": 119.5,
+     "proj": 97.7,
      "last": 224.6,
-     "adp": 50.1,
+     "adp": 51.9,
      "pick": 64,
      "round": 7,
-     "value": 13.9,
+     "value": 12.1,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -3881,12 +3452,12 @@
      "name": "Jordan Love",
      "pos": "QB",
      "team": "GB",
-     "proj": 151.5,
+     "proj": 147.8,
      "last": 288.9,
-     "adp": 95.3,
+     "adp": 113.9,
      "pick": 104,
      "round": 11,
-     "value": 8.7,
+     "value": -9.9,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -3894,12 +3465,12 @@
      "name": "Makai Lemon",
      "pos": "WR",
      "team": "PHI",
-     "proj": 44.8,
+     "proj": 44.7,
      "last": null,
-     "adp": 151.8,
+     "adp": 153.6,
      "pick": 126,
      "round": 13,
-     "value": -25.8,
+     "value": -27.6,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -3907,12 +3478,12 @@
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "team": "LV",
-     "proj": 48.4,
+     "proj": 43.1,
      "last": null,
-     "adp": 168.7,
+     "adp": 168.6,
      "pick": 131,
      "round": 14,
-     "value": -37.7,
+     "value": -37.6,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -3920,12 +3491,12 @@
      "name": "Ka'imi Fairbairn",
      "pos": "K",
      "team": "HOU",
-     "proj": 81.5,
+     "proj": 65.3,
      "last": 190.0,
-     "adp": 118.1,
+     "adp": 121.9,
      "pick": 144,
      "round": 15,
-     "value": 25.9,
+     "value": 22.1,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -3933,22 +3504,22 @@
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
-     "proj": 68.0,
+     "proj": 61.0,
      "last": 126.1,
-     "adp": 133.1,
+     "adp": 142.8,
      "pick": 157,
      "round": 16,
-     "value": 23.9,
-     "injury": "ACTIVE",
+     "value": 14.2,
+     "injury": "QUESTIONABLE",
      "starter": false
     },
     {
      "name": "DeMario Douglas",
      "pos": "WR",
      "team": "NE",
-     "proj": 49.9,
+     "proj": 51.9,
      "last": 95.8,
-     "adp": 165.7,
+     "adp": 169.3,
      "pick": null,
      "round": null,
      "value": null,
@@ -3959,9 +3530,9 @@
      "name": "Chig Okonkwo",
      "pos": "TE",
      "team": "WSH",
-     "proj": 82.5,
+     "proj": 64.1,
      "last": 124.0,
-     "adp": 166.3,
+     "adp": 162.2,
      "pick": null,
      "round": null,
      "value": null,
@@ -3972,9 +3543,9 @@
      "name": "Devaughn Vele",
      "pos": "WR",
      "team": "NO",
-     "proj": 48.1,
+     "proj": 54.3,
      "last": 66.3,
-     "adp": 168.9,
+     "adp": 169.1,
      "pick": null,
      "round": null,
      "value": null,
@@ -3985,9 +3556,9 @@
      "name": "Jacoby Brissett",
      "pos": "QB",
      "team": "BAL",
-     "proj": 86.6,
+     "proj": 82.0,
      "last": 277.8,
-     "adp": 169.0,
+     "adp": 169.3,
      "pick": null,
      "round": null,
      "value": null,
@@ -3995,10 +3566,513 @@
      "starter": false
     }
    ],
-   "score": -0.712,
+   "score": -0.628,
+   "modelRank": 7,
+   "modelGrade": "C",
+   "standing": 7
+  },
+  {
+   "id": 4,
+   "name": "Coke Drinkers",
+   "abbrev": "CDs",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/771896d0-8b9a-11f0-b1c3-bf61c28fbeb9",
+   "manager": {
+    "first": "Nicky",
+    "last": "Wilson",
+    "nick": "Nokia Wolson",
+    "notes": "7-7 in 2025, 5 seed, made the playoffs with FIVE waiver moves all year. Was 'Beginner's Luck' in 2024 (9th). Drafted two kickers in 2026."
+   },
+   "draftSlot": 8,
+   "record": {
+    "w": 6,
+    "l": 5,
+    "pf": 1484.2,
+    "pa": 1339.9
+   },
+   "weekly": [
+    {
+     "wk": 1,
+     "pts": 153.0,
+     "opp": 6,
+     "oppPts": 160.6,
+     "win": false
+    },
+    {
+     "wk": 2,
+     "pts": 72.1,
+     "opp": 5,
+     "oppPts": 121.4,
+     "win": false
+    },
+    {
+     "wk": 3,
+     "pts": 144.3,
+     "opp": 7,
+     "oppPts": 148.1,
+     "win": false
+    },
+    {
+     "wk": 4,
+     "pts": 135.8,
+     "opp": 8,
+     "oppPts": 101.9,
+     "win": true
+    },
+    {
+     "wk": 5,
+     "pts": 152.5,
+     "opp": 11,
+     "oppPts": 127.0,
+     "win": true
+    },
+    {
+     "wk": 6,
+     "pts": 144.7,
+     "opp": 1,
+     "oppPts": 81.7,
+     "win": true
+    },
+    {
+     "wk": 7,
+     "pts": 167.0,
+     "opp": 2,
+     "oppPts": 121.0,
+     "win": true
+    },
+    {
+     "wk": 8,
+     "pts": 181.0,
+     "opp": 10,
+     "oppPts": 79.0,
+     "win": true
+    },
+    {
+     "wk": 9,
+     "pts": 143.3,
+     "opp": 3,
+     "oppPts": 114.7,
+     "win": true
+    },
+    {
+     "wk": 10,
+     "pts": 92.6,
+     "opp": 6,
+     "oppPts": 134.1,
+     "win": false
+    },
+    {
+     "wk": 11,
+     "pts": 97.9,
+     "opp": 5,
+     "oppPts": 150.4,
+     "win": false
+    }
+   ],
+   "trans": {
+    "acquisitions": 8,
+    "drops": 7,
+    "trades": 1,
+    "moveToActive": 68
+   },
+   "startPts": 901.7,
+   "benchPts": 328.5,
+   "lastYearStarterPts": 2168.2,
+   "valueTotal": -87.5,
+   "starters": {
+    "QB": {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "proj": 172.7
+    },
+    "RB1": {
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "proj": 84.5
+    },
+    "RB2": {
+     "name": "Kenny Gainwell",
+     "pos": "RB",
+     "proj": 63.1
+    },
+    "WR1": {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "proj": 122.4
+    },
+    "WR2": {
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "proj": 107.0
+    },
+    "TE": {
+     "name": "Trey McBride",
+     "pos": "TE",
+     "proj": 89.1
+    },
+    "OP": {
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "proj": 127.0
+    },
+    "FLEX": {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "proj": 73.9
+    },
+    "K": {
+     "name": "Cameron Dicker",
+     "pos": "K",
+     "proj": 62.0
+    }
+   },
+   "steals": [
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "pick": 108,
+     "round": 11,
+     "adp": 56.4,
+     "value": 51.6,
+     "proj": 122.4
+    },
+    {
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "pick": 68,
+     "round": 7,
+     "adp": 31.4,
+     "value": 36.6,
+     "proj": 107.0
+    },
+    {
+     "name": "Jason Myers",
+     "pos": "K",
+     "pick": 148,
+     "round": 15,
+     "adp": 134.6,
+     "value": 13.4,
+     "proj": 53.6
+    }
+   ],
+   "reaches": [
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "pick": 67,
+     "round": 7,
+     "adp": 108.9,
+     "value": -41.9,
+     "proj": 73.9
+    },
+    {
+     "name": "Kenny Gainwell",
+     "pos": "RB",
+     "pick": 93,
+     "round": 10,
+     "adp": 133.1,
+     "value": -40.1,
+     "proj": 63.1
+    },
+    {
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "pick": 73,
+     "round": 8,
+     "adp": 111.1,
+     "value": -38.1,
+     "proj": 60.8
+    }
+   ],
+   "posCounts": {
+    "WR": 6,
+    "QB": 3,
+    "TE": 2,
+    "RB": 4,
+    "K": 2
+   },
+   "questionable": [
+    "Puka Nacua"
+   ],
+   "rookies": [],
+   "qbs": [
+    {
+     "name": "Trevor Lawrence",
+     "proj": 172.7,
+     "last": 396.9,
+     "round": 3
+    },
+    {
+     "name": "Caleb Williams",
+     "proj": 127.0,
+     "last": 387.5,
+     "round": 5
+    },
+    {
+     "name": "Geno Smith",
+     "proj": 116.9,
+     "last": 199.9,
+     "round": null
+    }
+   ],
+   "firstPick": {
+    "name": "Puka Nacua",
+    "pos": "WR",
+    "pick": 8
+   },
+   "kickerRound": 14,
+   "history": {
+    "2025": {
+     "id": 4,
+     "name": "Coke Drinkers",
+     "w": 7,
+     "l": 7,
+     "pf": 1907.5,
+     "pa": 1773.6,
+     "seed": 5,
+     "rank": 1,
+     "acq": 5,
+     "trades": 0
+    },
+    "2024": {
+     "id": 4,
+     "name": "Beginner's Luck",
+     "w": 6,
+     "l": 8,
+     "pf": 1644.3,
+     "pa": 1635.5,
+     "seed": 7,
+     "rank": 9,
+     "acq": 16,
+     "trades": 1
+    }
+   },
+   "roster": [
+    {
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "team": "LAR",
+     "proj": 0.0,
+     "last": 373.0,
+     "adp": 42.4,
+     "pick": 8,
+     "round": 1,
+     "value": -34.4,
+     "injury": "INJURY_RESERVE",
+     "starter": false
+    },
+    {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "team": "JAX",
+     "proj": 172.7,
+     "last": 396.9,
+     "adp": 78.6,
+     "pick": 28,
+     "round": 3,
+     "value": -50.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Trey McBride",
+     "pos": "TE",
+     "team": "ARI",
+     "proj": 89.1,
+     "last": 315.9,
+     "adp": 21.4,
+     "pick": 33,
+     "round": 4,
+     "value": 11.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "team": "CHI",
+     "proj": 127.0,
+     "last": 387.5,
+     "adp": 83.0,
+     "pick": 48,
+     "round": 5,
+     "value": -35.0,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "team": "NO",
+     "proj": 84.5,
+     "last": 253.9,
+     "adp": 85.8,
+     "pick": 53,
+     "round": 6,
+     "value": -32.8,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "proj": 73.9,
+     "last": 146.1,
+     "adp": 108.9,
+     "pick": 67,
+     "round": 7,
+     "value": -41.9,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "team": "CIN",
+     "proj": 107.0,
+     "last": 211.6,
+     "adp": 31.4,
+     "pick": 68,
+     "round": 7,
+     "value": 36.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "team": "ATL",
+     "proj": 60.8,
+     "last": 210.8,
+     "adp": 111.1,
+     "pick": 73,
+     "round": 8,
+     "value": -38.1,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Kenny Gainwell",
+     "pos": "RB",
+     "team": "TB",
+     "proj": 63.1,
+     "last": 219.3,
+     "adp": 133.1,
+     "pick": 93,
+     "round": 10,
+     "value": -40.1,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "proj": 122.4,
+     "last": 70.0,
+     "adp": 56.4,
+     "pick": 108,
+     "round": 11,
+     "value": 51.6,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Rachaad White",
+     "pos": "RB",
+     "team": "WSH",
+     "proj": 11.4,
+     "last": 143.0,
+     "adp": 146.1,
+     "pick": 128,
+     "round": 13,
+     "value": -18.1,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Cameron Dicker",
+     "pos": "K",
+     "team": "LAC",
+     "proj": 62.0,
+     "last": 167.0,
+     "adp": 125.7,
+     "pick": 133,
+     "round": 14,
+     "value": 7.3,
+     "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Jason Myers",
+     "pos": "K",
+     "team": "SEA",
+     "proj": 53.6,
+     "last": 195.0,
+     "adp": 134.6,
+     "pick": 148,
+     "round": 15,
+     "value": 13.4,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "team": "BUF",
+     "proj": 67.4,
+     "last": 164.4,
+     "adp": 144.8,
+     "pick": 153,
+     "round": 16,
+     "value": 8.2,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Geno Smith",
+     "pos": "QB",
+     "team": "NYJ",
+     "proj": 116.9,
+     "last": 199.9,
+     "adp": 169.3,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Devin Singletary",
+     "pos": "RB",
+     "team": "NYG",
+     "proj": 22.5,
+     "last": 108.8,
+     "adp": 169.6,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "team": "NYJ",
+     "proj": 60.9,
+     "last": 85.9,
+     "adp": 168.4,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    }
+   ],
+   "score": -0.644,
    "modelRank": 8,
    "modelGrade": "C",
-   "standing": 6
+   "standing": 5
   },
   {
    "id": 3,
@@ -4014,9 +4088,9 @@
    "draftSlot": 2,
    "record": {
     "w": 4,
-    "l": 6,
-    "pf": 1225.6,
-    "pa": 1417.6
+    "l": 7,
+    "pf": 1353.4,
+    "pa": 1547.8
    },
    "weekly": [
     {
@@ -4088,63 +4162,70 @@
      "opp": 10,
      "oppPts": 112.3,
      "win": true
+    },
+    {
+     "wk": 11,
+     "pts": 127.8,
+     "opp": 6,
+     "oppPts": 130.2,
+     "win": false
     }
    ],
    "trans": {
-    "acquisitions": 12,
-    "drops": 11,
+    "acquisitions": 15,
+    "drops": 14,
     "trades": 0,
-    "moveToActive": 33
+    "moveToActive": 43
    },
-   "startPts": 1008.1,
-   "benchPts": 330.7,
-   "lastYearStarterPts": 1378.0,
-   "valueTotal": -141.2,
+   "startPts": 918.2,
+   "benchPts": 303.0,
+   "lastYearStarterPts": 1643.1,
+   "valueTotal": -127.2,
    "starters": {
     "QB": {
      "name": "J.J. McCarthy",
      "pos": "QB",
-     "proj": 142.0
+     "proj": 125.6
     },
     "RB1": {
      "name": "Chuba Hubbard",
      "pos": "RB",
-     "proj": 148.6
+     "proj": 129.8
     },
     "RB2": {
      "name": "Kyren Williams",
      "pos": "RB",
-     "proj": 109.0
+     "proj": 102.9
     },
     "WR1": {
      "name": "Ja'Marr Chase",
      "pos": "WR",
-     "proj": 198.4
+     "proj": 169.6
     },
     "WR2": {
-     "name": "Courtland Sutton",
+     "name": "KC Concepcion",
      "pos": "WR",
-     "proj": 75.8
+     "proj": 73.0
     },
     "TE": {
      "name": "Colston Loveland",
      "pos": "TE",
-     "proj": 97.0
+     "proj": 71.3
     },
     "OP": {
-     "name": "David Montgomery",
-     "pos": "RB",
-     "proj": 89.4
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "proj": 111.4
     },
     "FLEX": {
-     "name": "KC Concepcion",
-     "pos": "WR",
-     "proj": 72.9
+     "name": "David Montgomery",
+     "pos": "RB",
+     "proj": 75.0
     },
     "K": {
-     "name": "Dominic Zvada",
+     "name": "Harrison Butker",
      "pos": "K",
-     "proj": 75.0
+     "proj": 59.6
     }
    },
    "steals": [
@@ -4153,27 +4234,27 @@
      "pos": "RB",
      "pick": 119,
      "round": 12,
-     "adp": 57.8,
-     "value": 61.2,
-     "proj": 148.6
+     "adp": 47.9,
+     "value": 71.1,
+     "proj": 129.8
     },
     {
      "name": "Josh Downs",
      "pos": "WR",
      "pick": 139,
      "round": 14,
-     "adp": 125.8,
-     "value": 13.2,
-     "proj": 70.3
+     "adp": 129.2,
+     "value": 9.8,
+     "proj": 59.6
     },
     {
      "name": "Colston Loveland",
      "pos": "TE",
      "pick": 59,
      "round": 6,
-     "adp": 53.0,
-     "value": 6.0,
-     "proj": 97.0
+     "adp": 51.0,
+     "value": 8.0,
+     "proj": 71.3
     }
    ],
    "reaches": [
@@ -4182,54 +4263,59 @@
      "pos": "RB",
      "pick": 82,
      "round": 9,
-     "adp": 137.3,
-     "value": -55.3,
-     "proj": 72.1
-    },
-    {
-     "name": "David Montgomery",
-     "pos": "RB",
-     "pick": 62,
-     "round": 7,
-     "adp": 117.1,
-     "value": -55.1,
-     "proj": 89.4
+     "adp": 139.5,
+     "value": -57.5,
+     "proj": 60.6
     },
     {
      "name": "Courtland Sutton",
      "pos": "WR",
      "pick": 79,
      "round": 8,
-     "adp": 129.1,
-     "value": -50.1,
-     "proj": 75.8
+     "adp": 129.9,
+     "value": -50.9,
+     "proj": 55.1
+    },
+    {
+     "name": "David Montgomery",
+     "pos": "RB",
+     "pick": 62,
+     "round": 7,
+     "adp": 107.8,
+     "value": -45.8,
+     "proj": 75.0
     }
    ],
    "posCounts": {
     "WR": 6,
-    "QB": 2,
+    "QB": 3,
     "RB": 5,
-    "TE": 3,
+    "TE": 2,
     "K": 1
    },
    "questionable": [
     "Drake Maye",
-    "Jacory Croskey-Merritt"
+    "Justin Herbert"
    ],
    "rookies": [
-    "KC Concepcion",
-    "Dominic Zvada"
+    "KC Concepcion"
    ],
    "qbs": [
     {
      "name": "J.J. McCarthy",
-     "proj": 142.0,
+     "proj": 125.6,
      "last": 132.1,
      "round": null
     },
     {
+     "name": "Justin Herbert",
+     "proj": 111.4,
+     "last": 340.8,
+     "round": 5
+    },
+    {
      "name": "Drake Maye",
-     "proj": 56.5,
+     "proj": 0.0,
      "last": 429.2,
      "round": 2
     }
@@ -4239,7 +4325,7 @@
     "pos": "WR",
     "pick": 2
    },
-   "kickerRound": null,
+   "kickerRound": 16,
    "history": {
     "2025": {
      "id": 3,
@@ -4271,12 +4357,12 @@
      "name": "Ja'Marr Chase",
      "pos": "WR",
      "team": "CIN",
-     "proj": 198.4,
+     "proj": 169.6,
      "last": 311.6,
-     "adp": 4.5,
+     "adp": 4.3,
      "pick": 2,
      "round": 1,
-     "value": -2.5,
+     "value": -2.3,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4284,38 +4370,51 @@
      "name": "Drake Maye",
      "pos": "QB",
      "team": "NE",
-     "proj": 56.5,
+     "proj": 0.0,
      "last": 429.2,
-     "adp": 66.9,
+     "adp": 99.8,
      "pick": 19,
      "round": 2,
-     "value": -47.9,
-     "injury": "DOUBTFUL",
+     "value": -80.8,
+     "injury": "OUT",
      "starter": false
     },
     {
      "name": "Kyren Williams",
      "pos": "RB",
      "team": "LAR",
-     "proj": 109.0,
+     "proj": 102.9,
      "last": 259.3,
-     "adp": 40.1,
+     "adp": 50.2,
      "pick": 39,
      "round": 4,
-     "value": -1.1,
+     "value": -11.2,
      "injury": "ACTIVE",
+     "starter": true
+    },
+    {
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "team": "LAC",
+     "proj": 111.4,
+     "last": 340.8,
+     "adp": 133.4,
+     "pick": 49,
+     "round": 5,
+     "value": -84.4,
+     "injury": "QUESTIONABLE",
      "starter": true
     },
     {
      "name": "Colston Loveland",
      "pos": "TE",
      "team": "CHI",
-     "proj": 97.0,
+     "proj": 71.3,
      "last": 165.1,
-     "adp": 53.0,
+     "adp": 51.0,
      "pick": 59,
      "round": 6,
-     "value": 6.0,
+     "value": 8.0,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4323,12 +4422,12 @@
      "name": "David Montgomery",
      "pos": "RB",
      "team": "HOU",
-     "proj": 89.4,
+     "proj": 75.0,
      "last": 166.8,
-     "adp": 117.1,
+     "adp": 107.8,
      "pick": 62,
      "round": 7,
-     "value": -55.1,
+     "value": -45.8,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4336,25 +4435,25 @@
      "name": "Courtland Sutton",
      "pos": "WR",
      "team": "DEN",
-     "proj": 75.8,
+     "proj": 55.1,
      "last": 219.7,
-     "adp": 129.1,
+     "adp": 129.9,
      "pick": 79,
      "round": 8,
-     "value": -50.1,
+     "value": -50.9,
      "injury": "ACTIVE",
-     "starter": true
+     "starter": false
     },
     {
      "name": "Rico Dowdle",
      "pos": "RB",
      "team": "PIT",
-     "proj": 72.1,
+     "proj": 60.6,
      "last": 214.3,
-     "adp": 137.3,
+     "adp": 139.5,
      "pick": 82,
      "round": 9,
-     "value": -55.3,
+     "value": -57.5,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -4362,25 +4461,25 @@
      "name": "Jacory Croskey-Merritt",
      "pos": "RB",
      "team": "WSH",
-     "proj": 60.1,
+     "proj": 72.1,
      "last": 136.3,
-     "adp": 158.3,
+     "adp": 152.6,
      "pick": 114,
      "round": 12,
-     "value": -44.3,
-     "injury": "INJURY_RESERVE",
+     "value": -38.6,
+     "injury": "ACTIVE",
      "starter": false
     },
     {
      "name": "Chuba Hubbard",
      "pos": "RB",
      "team": "CAR",
-     "proj": 148.6,
+     "proj": 129.8,
      "last": 123.4,
-     "adp": 57.8,
+     "adp": 47.9,
      "pick": 119,
      "round": 12,
-     "value": 61.2,
+     "value": 71.1,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4388,12 +4487,12 @@
      "name": "Mark Andrews",
      "pos": "TE",
      "team": "BAL",
-     "proj": 52.3,
+     "proj": 40.4,
      "last": 131.0,
-     "adp": 154.9,
+     "adp": 152.2,
      "pick": 122,
      "round": 13,
-     "value": -32.9,
+     "value": -30.2,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -4401,12 +4500,12 @@
      "name": "KC Concepcion",
      "pos": "WR",
      "team": "CLE",
-     "proj": 72.9,
+     "proj": 73.0,
      "last": null,
-     "adp": 144.1,
+     "adp": 145.6,
      "pick": 124,
      "round": 13,
-     "value": -20.1,
+     "value": -21.6,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4414,22 +4513,48 @@
      "name": "Josh Downs",
      "pos": "WR",
      "team": "KC",
-     "proj": 70.3,
+     "proj": 59.6,
      "last": 134.4,
-     "adp": 125.8,
+     "adp": 129.2,
      "pick": 139,
      "round": 14,
-     "value": 13.2,
+     "value": 9.8,
      "injury": "ACTIVE",
      "starter": false
+    },
+    {
+     "name": "Harrison Butker",
+     "pos": "K",
+     "team": "KC",
+     "proj": 59.6,
+     "last": 144.0,
+     "adp": 156.9,
+     "pick": 152,
+     "round": 16,
+     "value": -4.9,
+     "injury": "ACTIVE",
+     "starter": true
     },
     {
      "name": "Keenan Allen",
      "pos": "WR",
      "team": "SF",
-     "proj": 59.5,
+     "proj": 50.1,
      "last": 182.7,
-     "adp": 158.1,
+     "adp": 160.8,
+     "pick": null,
+     "round": null,
+     "value": null,
+     "injury": "ACTIVE",
+     "starter": false
+    },
+    {
+     "name": "Malik Washington",
+     "pos": "WR",
+     "team": "MIA",
+     "proj": 55.6,
+     "last": 114.7,
+     "adp": 169.0,
      "pick": null,
      "round": null,
      "value": null,
@@ -4440,58 +4565,19 @@
      "name": "J.J. McCarthy",
      "pos": "QB",
      "team": "NYG",
-     "proj": 142.0,
+     "proj": 125.6,
      "last": 132.1,
-     "adp": 167.0,
+     "adp": 167.4,
      "pick": null,
      "round": null,
      "value": null,
      "injury": "ACTIVE",
      "starter": true
-    },
-    {
-     "name": "Malik Washington",
-     "pos": "WR",
-     "team": "MIA",
-     "proj": 61.5,
-     "last": 114.7,
-     "adp": 169.0,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
-    },
-    {
-     "name": "Dominic Zvada",
-     "pos": "K",
-     "team": "NYG",
-     "proj": 75.0,
-     "last": null,
-     "adp": 167.3,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": true
-    },
-    {
-     "name": "Brenton Strange",
-     "pos": "TE",
-     "team": "JAX",
-     "proj": 66.7,
-     "last": 118.0,
-     "adp": 154.0,
-     "pick": null,
-     "round": null,
-     "value": null,
-     "injury": "ACTIVE",
-     "starter": false
     }
    ],
-   "score": -1.165,
+   "score": -0.738,
    "modelRank": 9,
-   "modelGrade": "C-",
+   "modelGrade": "C",
    "standing": 9
   },
   {
@@ -4508,9 +4594,9 @@
    "draftSlot": 7,
    "record": {
     "w": 0,
-    "l": 10,
-    "pf": 1147.0,
-    "pa": 1470.4
+    "l": 11,
+    "pf": 1260.2,
+    "pa": 1600.1
    },
    "weekly": [
     {
@@ -4582,63 +4668,70 @@
      "opp": 3,
      "oppPts": 133.9,
      "win": false
+    },
+    {
+     "wk": 11,
+     "pts": 113.2,
+     "opp": 11,
+     "oppPts": 129.7,
+     "win": false
     }
    ],
    "trans": {
     "acquisitions": 15,
     "drops": 15,
     "trades": 1,
-    "moveToActive": 28
+    "moveToActive": 29
    },
-   "startPts": 961.9,
-   "benchPts": 354.9,
-   "lastYearStarterPts": 1899.6,
-   "valueTotal": -199.9,
+   "startPts": 790.7,
+   "benchPts": 314.5,
+   "lastYearStarterPts": 1703.9,
+   "valueTotal": -203.2,
    "starters": {
     "QB": {
      "name": "Bryce Young",
      "pos": "QB",
-     "proj": 150.9
+     "proj": 132.8
     },
     "RB1": {
      "name": "Ollie Gordon II",
      "pos": "RB",
-     "proj": 117.9
+     "proj": 83.3
     },
     "RB2": {
      "name": "Jonathan Taylor",
      "pos": "RB",
-     "proj": 114.1
+     "proj": 81.8
     },
     "WR1": {
      "name": "George Pickens",
      "pos": "WR",
-     "proj": 98.3
+     "proj": 88.4
     },
     "WR2": {
-     "name": "Emeka Egbuka",
+     "name": "Antonio Williams",
      "pos": "WR",
-     "proj": 89.3
+     "proj": 78.4
     },
     "TE": {
      "name": "Dallas Goedert",
      "pos": "TE",
-     "proj": 64.2
+     "proj": 52.4
     },
     "OP": {
      "name": "Tyler Shough",
      "pos": "QB",
-     "proj": 142.5
+     "proj": 124.8
     },
     "FLEX": {
      "name": "Saquon Barkley",
      "pos": "RB",
-     "proj": 109.0
+     "proj": 81.7
     },
     "K": {
      "name": "Jake Bates",
      "pos": "K",
-     "proj": 75.7
+     "proj": 67.1
     }
    },
    "steals": [
@@ -4647,27 +4740,27 @@
      "pos": "RB",
      "pick": 120,
      "round": 12,
-     "adp": 120.2,
-     "value": -0.2,
-     "proj": 89.0
+     "adp": 112.0,
+     "value": 8.0,
+     "proj": 81.3
+    },
+    {
+     "name": "George Pickens",
+     "pos": "WR",
+     "pick": 34,
+     "round": 4,
+     "adp": 32.0,
+     "value": 2.0,
+     "proj": 88.4
     },
     {
      "name": "Jake Bates",
      "pos": "K",
      "pick": 154,
      "round": 16,
-     "adp": 156.8,
-     "value": -2.8,
-     "proj": 75.7
-    },
-    {
-     "name": "Jonathan Taylor",
-     "pos": "RB",
-     "pick": 7,
-     "round": 1,
-     "adp": 12.5,
-     "value": -5.5,
-     "proj": 114.1
+     "adp": 156.4,
+     "value": -2.4,
+     "proj": 67.1
     }
    ],
    "reaches": [
@@ -4676,27 +4769,27 @@
      "pos": "RB",
      "pick": 54,
      "round": 6,
-     "adp": 118.5,
-     "value": -64.5,
-     "proj": 60.1
+     "adp": 120.8,
+     "value": -66.8,
+     "proj": 59.6
     },
     {
      "name": "Dallas Goedert",
      "pos": "TE",
      "pick": 94,
      "round": 10,
-     "adp": 134.7,
-     "value": -40.7,
-     "proj": 64.2
+     "adp": 135.3,
+     "value": -41.3,
+     "proj": 52.4
     },
     {
-     "name": "Hunter Henry",
-     "pos": "TE",
-     "pick": 129,
-     "round": 13,
-     "adp": 160.3,
-     "value": -31.3,
-     "proj": 47.0
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "pick": 27,
+     "round": 3,
+     "adp": 68.0,
+     "value": -41.0,
+     "proj": 28.7
     }
    ],
    "posCounts": {
@@ -4718,13 +4811,13 @@
    "qbs": [
     {
      "name": "Bryce Young",
-     "proj": 150.9,
+     "proj": 132.8,
      "last": 256.6,
      "round": null
     },
     {
      "name": "Tyler Shough",
-     "proj": 142.5,
+     "proj": 124.8,
      "last": 180.6,
      "round": 9
     }
@@ -4766,12 +4859,12 @@
      "name": "Jonathan Taylor",
      "pos": "RB",
      "team": "IND",
-     "proj": 114.1,
+     "proj": 81.8,
      "last": 360.3,
-     "adp": 12.5,
+     "adp": 15.8,
      "pick": 7,
      "round": 1,
-     "value": -5.5,
+     "value": -8.8,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4779,12 +4872,12 @@
      "name": "Saquon Barkley",
      "pos": "RB",
      "team": "PHI",
-     "proj": 109.0,
+     "proj": 81.7,
      "last": 230.3,
-     "adp": 35.9,
+     "adp": 36.7,
      "pick": 14,
      "round": 2,
-     "value": -21.9,
+     "value": -22.7,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4792,25 +4885,25 @@
      "name": "A.J. Brown",
      "pos": "WR",
      "team": "NE",
-     "proj": 71.8,
+     "proj": 28.7,
      "last": 220.3,
-     "adp": 55.8,
+     "adp": 68.0,
      "pick": 27,
      "round": 3,
-     "value": -28.8,
-     "injury": "QUESTIONABLE",
+     "value": -41.0,
+     "injury": "DOUBTFUL",
      "starter": false
     },
     {
      "name": "George Pickens",
      "pos": "WR",
      "team": "DAL",
-     "proj": 98.3,
+     "proj": 88.4,
      "last": 291.9,
-     "adp": 43.1,
+     "adp": 32.0,
      "pick": 34,
      "round": 4,
-     "value": -9.1,
+     "value": 2.0,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4818,25 +4911,25 @@
      "name": "Emeka Egbuka",
      "pos": "WR",
      "team": "TB",
-     "proj": 89.3,
+     "proj": 71.5,
      "last": 195.7,
-     "adp": 76.2,
+     "adp": 79.6,
      "pick": 47,
      "round": 5,
-     "value": -29.2,
+     "value": -32.6,
      "injury": "ACTIVE",
-     "starter": true
+     "starter": false
     },
     {
      "name": "Jadarian Price",
      "pos": "RB",
      "team": "SEA",
-     "proj": 60.1,
+     "proj": 59.6,
      "last": null,
-     "adp": 118.5,
+     "adp": 120.8,
      "pick": 54,
      "round": 6,
-     "value": -64.5,
+     "value": -66.8,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -4844,12 +4937,12 @@
      "name": "Tyler Shough",
      "pos": "QB",
      "team": "NO",
-     "proj": 142.5,
+     "proj": 124.8,
      "last": 180.6,
-     "adp": 149.1,
+     "adp": 155.2,
      "pick": 88,
      "round": 9,
-     "value": -61.1,
+     "value": -67.2,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4857,12 +4950,12 @@
      "name": "Dallas Goedert",
      "pos": "TE",
      "team": "PHI",
-     "proj": 64.2,
+     "proj": 52.4,
      "last": 185.1,
-     "adp": 134.7,
+     "adp": 135.3,
      "pick": 94,
      "round": 10,
-     "value": -40.7,
+     "value": -41.3,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4870,12 +4963,12 @@
      "name": "Blake Corum",
      "pos": "RB",
      "team": "LAR",
-     "proj": 89.0,
+     "proj": 81.3,
      "last": 122.2,
-     "adp": 120.2,
+     "adp": 112.0,
      "pick": 120,
      "round": 12,
-     "value": -0.2,
+     "value": 8.0,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -4883,12 +4976,12 @@
      "name": "Hunter Henry",
      "pos": "TE",
      "team": "NE",
-     "proj": 47.0,
+     "proj": 45.6,
      "last": 178.8,
-     "adp": 160.3,
+     "adp": 165.3,
      "pick": 129,
      "round": 13,
-     "value": -31.3,
+     "value": -36.3,
      "injury": "ACTIVE",
      "starter": false
     },
@@ -4896,12 +4989,12 @@
      "name": "Jake Bates",
      "pos": "K",
      "team": "DET",
-     "proj": 75.7,
+     "proj": 67.1,
      "last": 145.0,
-     "adp": 156.8,
+     "adp": 156.4,
      "pick": 154,
      "round": 16,
-     "value": -2.8,
+     "value": -2.4,
      "injury": "ACTIVE",
      "starter": true
     },
@@ -4909,9 +5002,9 @@
      "name": "Bryce Young",
      "pos": "QB",
      "team": "CAR",
-     "proj": 150.9,
+     "proj": 132.8,
      "last": 256.6,
-     "adp": 149.5,
+     "adp": 159.1,
      "pick": null,
      "round": null,
      "value": null,
@@ -4922,9 +5015,9 @@
      "name": "Ollie Gordon II",
      "pos": "RB",
      "team": "MIA",
-     "proj": 117.9,
+     "proj": 83.3,
      "last": 54.1,
-     "adp": 124.0,
+     "adp": 134.5,
      "pick": null,
      "round": null,
      "value": null,
@@ -4935,9 +5028,9 @@
      "name": "Braelon Allen",
      "pos": "RB",
      "team": "NYJ",
-     "proj": 51.3,
+     "proj": 48.6,
      "last": 13.3,
-     "adp": 160.9,
+     "adp": 165.3,
      "pick": null,
      "round": null,
      "value": null,
@@ -4948,9 +5041,9 @@
      "name": "Omar Cooper Jr.",
      "pos": "WR",
      "team": "NYJ",
-     "proj": 60.4,
+     "proj": 53.5,
      "last": null,
-     "adp": 167.1,
+     "adp": 169.3,
      "pick": null,
      "round": null,
      "value": null,
@@ -4961,17 +5054,17 @@
      "name": "Antonio Williams",
      "pos": "WR",
      "team": "WSH",
-     "proj": 73.6,
+     "proj": 78.4,
      "last": null,
-     "adp": 169.2,
+     "adp": 164.9,
      "pick": null,
      "round": null,
      "value": null,
      "injury": "ACTIVE",
-     "starter": false
+     "starter": true
     }
    ],
-   "score": -1.593,
+   "score": -1.87,
    "modelRank": 10,
    "modelGrade": "D",
    "standing": 10
@@ -4984,21 +5077,33 @@
     "pos": "RB",
     "pick": 119,
     "round": 12,
-    "adp": 57.8,
-    "value": 61.2,
-    "proj": 148.6,
+    "adp": 47.9,
+    "value": 71.1,
+    "proj": 129.8,
     "last": 123.4,
     "teamId": 3,
     "teamName": "Ball Sniffers"
+   },
+   {
+    "name": "Cam Little",
+    "pos": "K",
+    "pick": 151,
+    "round": 16,
+    "adp": 95.4,
+    "value": 55.6,
+    "proj": 80.9,
+    "last": 162.0,
+    "teamId": 7,
+    "teamName": "The Slice Masters"
    },
    {
     "name": "Christian Watson",
     "pos": "WR",
     "pick": 106,
     "round": 11,
-    "adp": 47.0,
-    "value": 59.0,
-    "proj": 104.6,
+    "adp": 52.9,
+    "value": 53.1,
+    "proj": 103.1,
     "last": 132.4,
     "teamId": 7,
     "teamName": "The Slice Masters"
@@ -5008,9 +5113,9 @@
     "pos": "WR",
     "pick": 108,
     "round": 11,
-    "adp": 52.7,
-    "value": 55.3,
-    "proj": 124.1,
+    "adp": 56.4,
+    "value": 51.6,
+    "proj": 122.4,
     "last": 70.0,
     "teamId": 4,
     "teamName": "Coke Drinkers"
@@ -5020,9 +5125,9 @@
     "pos": "TE",
     "pick": 111,
     "round": 12,
-    "adp": 63.9,
-    "value": 47.1,
-    "proj": 103.7,
+    "adp": 62.8,
+    "value": 48.2,
+    "proj": 84.1,
     "last": 59.7,
     "teamId": 2,
     "teamName": "Soppin Wet"
@@ -5032,48 +5137,36 @@
     "pos": "TE",
     "pick": 92,
     "round": 10,
-    "adp": 50.3,
-    "value": 41.7,
-    "proj": 107.7,
+    "adp": 49.5,
+    "value": 42.5,
+    "proj": 93.8,
     "last": 161.5,
     "teamId": 11,
     "teamName": "She's Jay-len on my Waddle"
-   },
-   {
-    "name": "Cam Little",
-    "pos": "K",
-    "pick": 151,
-    "round": 16,
-    "adp": 111.2,
-    "value": 39.8,
-    "proj": 89.0,
-    "last": 162.0,
-    "teamId": 7,
-    "teamName": "The Slice Masters"
-   },
-   {
-    "name": "Tee Higgins",
-    "pos": "WR",
-    "pick": 68,
-    "round": 7,
-    "adp": 30.0,
-    "value": 38.0,
-    "proj": 131.1,
-    "last": 211.6,
-    "teamId": 4,
-    "teamName": "Coke Drinkers"
    },
    {
     "name": "Brandon Aubrey",
     "pos": "K",
     "pick": 123,
     "round": 13,
-    "adp": 91.0,
-    "value": 32.0,
-    "proj": 72.6,
+    "adp": 85.7,
+    "value": 37.3,
+    "proj": 59.2,
     "last": 184.6,
     "teamId": 5,
     "teamName": "Fair Weather Fallows"
+   },
+   {
+    "name": "Tee Higgins",
+    "pos": "WR",
+    "pick": 68,
+    "round": 7,
+    "adp": 31.4,
+    "value": 36.6,
+    "proj": 107.0,
+    "last": 211.6,
+    "teamId": 4,
+    "teamName": "Coke Drinkers"
    }
   ],
   "biggestReaches": [
@@ -5082,9 +5175,9 @@
     "pos": "RB",
     "pick": 54,
     "round": 6,
-    "adp": 118.5,
-    "value": -64.5,
-    "proj": 60.1,
+    "adp": 120.8,
+    "value": -66.8,
+    "proj": 59.6,
     "last": null,
     "teamId": 10,
     "teamName": "Mutant Ninja Tweakers"
@@ -5094,10 +5187,46 @@
     "pos": "RB",
     "pick": 82,
     "round": 9,
-    "adp": 137.3,
-    "value": -55.3,
-    "proj": 72.1,
+    "adp": 139.5,
+    "value": -57.5,
+    "proj": 60.6,
     "last": 214.3,
+    "teamId": 3,
+    "teamName": "Ball Sniffers"
+   },
+   {
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "pick": 44,
+    "round": 5,
+    "adp": 98.8,
+    "value": -54.8,
+    "proj": 80.3,
+    "last": 180.9,
+    "teamId": 8,
+    "teamName": "Big Sham"
+   },
+   {
+    "name": "TreVeyon Henderson",
+    "pos": "RB",
+    "pick": 72,
+    "round": 8,
+    "adp": 125.2,
+    "value": -53.2,
+    "proj": 0.0,
+    "last": 204.2,
+    "teamId": 11,
+    "teamName": "She's Jay-len on my Waddle"
+   },
+   {
+    "name": "Courtland Sutton",
+    "pos": "WR",
+    "pick": 79,
+    "round": 8,
+    "adp": 129.9,
+    "value": -50.9,
+    "proj": 55.1,
+    "last": 219.7,
     "teamId": 3,
     "teamName": "Ball Sniffers"
    },
@@ -5106,72 +5235,36 @@
     "pos": "RB",
     "pick": 62,
     "round": 7,
-    "adp": 117.1,
-    "value": -55.1,
-    "proj": 89.4,
+    "adp": 107.8,
+    "value": -45.8,
+    "proj": 75.0,
     "last": 166.8,
     "teamId": 3,
     "teamName": "Ball Sniffers"
    },
    {
-    "name": "TreVeyon Henderson",
+    "name": "Jeremiyah Love",
     "pos": "RB",
-    "pick": 72,
-    "round": 8,
-    "adp": 125.3,
-    "value": -53.3,
-    "proj": 0.0,
-    "last": 204.2,
-    "teamId": 11,
-    "teamName": "She's Jay-len on my Waddle"
+    "pick": 26,
+    "round": 3,
+    "adp": 71.1,
+    "value": -45.1,
+    "proj": 45.6,
+    "last": null,
+    "teamId": 7,
+    "teamName": "The Slice Masters"
    },
    {
-    "name": "Ladd McConkey",
+    "name": "De'Zhaun Stribling",
     "pos": "WR",
-    "pick": 44,
-    "round": 5,
-    "adp": 96.0,
-    "value": -52.0,
-    "proj": 80.3,
-    "last": 180.9,
-    "teamId": 8,
-    "teamName": "Big Sham"
-   },
-   {
-    "name": "Courtland Sutton",
-    "pos": "WR",
-    "pick": 79,
-    "round": 8,
-    "adp": 129.1,
-    "value": -50.1,
-    "proj": 75.8,
-    "last": 219.7,
-    "teamId": 3,
-    "teamName": "Ball Sniffers"
-   },
-   {
-    "name": "Jacory Croskey-Merritt",
-    "pos": "RB",
-    "pick": 114,
+    "pick": 117,
     "round": 12,
-    "adp": 158.3,
-    "value": -44.3,
-    "proj": 60.1,
-    "last": 136.3,
-    "teamId": 3,
-    "teamName": "Ball Sniffers"
-   },
-   {
-    "name": "Dallas Goedert",
-    "pos": "TE",
-    "pick": 94,
-    "round": 10,
-    "adp": 134.7,
-    "value": -40.7,
-    "proj": 64.2,
-    "last": 185.1,
-    "teamId": 10,
-    "teamName": "Mutant Ninja Tweakers"
+    "adp": 160.7,
+    "value": -43.7,
+    "proj": 0.0,
+    "last": null,
+    "teamId": 6,
+    "teamName": "Your meat too much"
    }
   ],
   "qbReaches": [
@@ -5180,60 +5273,60 @@
     "pos": "QB",
     "pick": 32,
     "round": 4,
-    "adp": 131.1,
-    "value": -99.1,
-    "proj": 122.5,
+    "adp": 136.2,
+    "value": -104.2,
+    "proj": 123.2,
     "last": 460.1,
     "teamId": 11,
     "teamName": "She's Jay-len on my Waddle"
-   },
-   {
-    "name": "Bo Nix",
-    "pos": "QB",
-    "pick": 43,
-    "round": 5,
-    "adp": 132.0,
-    "value": -89.0,
-    "proj": 171.1,
-    "last": 360.6,
-    "teamId": 5,
-    "teamName": "Fair Weather Fallows"
    },
    {
     "name": "Baker Mayfield",
     "pos": "QB",
     "pick": 78,
     "round": 8,
-    "adp": 166.4,
-    "value": -88.4,
-    "proj": 124.1,
+    "adp": 166.5,
+    "value": -88.5,
+    "proj": 114.1,
     "last": 324.2,
     "teamId": 5,
     "teamName": "Fair Weather Fallows"
    },
    {
-    "name": "Kyler Murray",
+    "name": "Justin Herbert",
     "pos": "QB",
-    "pick": 74,
-    "round": 8,
-    "adp": 158.8,
-    "value": -84.8,
-    "proj": 0.0,
-    "last": 90.3,
-    "teamId": 6,
-    "teamName": "Your meat too much"
+    "pick": 49,
+    "round": 5,
+    "adp": 133.4,
+    "value": -84.4,
+    "proj": 111.4,
+    "last": 340.8,
+    "teamId": 3,
+    "teamName": "Ball Sniffers"
    },
    {
-    "name": "Jared Goff",
+    "name": "Bo Nix",
     "pos": "QB",
-    "pick": 50,
+    "pick": 43,
     "round": 5,
-    "adp": 126.7,
-    "value": -76.7,
-    "proj": 169.2,
-    "last": 376.5,
-    "teamId": 2,
-    "teamName": "Soppin Wet"
+    "adp": 124.6,
+    "value": -81.6,
+    "proj": 147.7,
+    "last": 360.6,
+    "teamId": 5,
+    "teamName": "Fair Weather Fallows"
+   },
+   {
+    "name": "Drake Maye",
+    "pos": "QB",
+    "pick": 19,
+    "round": 2,
+    "adp": 99.8,
+    "value": -80.8,
+    "proj": 0.0,
+    "last": 429.2,
+    "teamId": 3,
+    "teamName": "Ball Sniffers"
    }
   ],
   "qbSteals": [
@@ -5242,60 +5335,60 @@
     "pos": "QB",
     "pick": 150,
     "round": 15,
-    "adp": 124.3,
-    "value": 25.7,
-    "proj": 207.0,
+    "adp": 115.7,
+    "value": 34.3,
+    "proj": 179.6,
     "last": 254.9,
     "teamId": 2,
     "teamName": "Soppin Wet"
-   },
-   {
-    "name": "Jordan Love",
-    "pos": "QB",
-    "pick": 104,
-    "round": 11,
-    "adp": 95.3,
-    "value": 8.7,
-    "proj": 151.5,
-    "last": 288.9,
-    "teamId": 8,
-    "teamName": "Big Sham"
    },
    {
     "name": "Joe Burrow",
     "pos": "QB",
     "pick": 20,
     "round": 2,
-    "adp": 28.6,
-    "value": -8.6,
-    "proj": 230.9,
+    "adp": 24.5,
+    "value": -4.5,
+    "proj": 203.7,
     "last": 173.1,
     "teamId": 1,
     "teamName": "Pots and Pans"
-   },
-   {
-    "name": "Josh Allen",
-    "pos": "QB",
-    "pick": 4,
-    "round": 1,
-    "adp": 13.1,
-    "value": -9.1,
-    "proj": 206.5,
-    "last": 417.9,
-    "teamId": 8,
-    "teamName": "Big Sham"
    },
    {
     "name": "Brock Purdy",
     "pos": "QB",
     "pick": 45,
     "round": 5,
-    "adp": 54.7,
-    "value": -9.7,
-    "proj": 186.5,
+    "adp": 52.5,
+    "value": -7.5,
+    "proj": 175.8,
     "last": 210.7,
     "teamId": 6,
     "teamName": "Your meat too much"
+   },
+   {
+    "name": "Jordan Love",
+    "pos": "QB",
+    "pick": 104,
+    "round": 11,
+    "adp": 113.9,
+    "value": -9.9,
+    "proj": 147.8,
+    "last": 288.9,
+    "teamId": 8,
+    "teamName": "Big Sham"
+   },
+   {
+    "name": "Josh Allen",
+    "pos": "QB",
+    "pick": 4,
+    "round": 1,
+    "adp": 14.7,
+    "value": -10.7,
+    "proj": 167.6,
+    "last": 417.9,
+    "teamId": 8,
+    "teamName": "Big Sham"
    }
   ],
   "firstQB": {
@@ -5321,49 +5414,49 @@
   },
   "qbCounts": {
    "2": 3,
-   "11": 3,
-   "7": 3,
    "1": 3,
+   "7": 3,
+   "11": 3,
    "6": 4,
    "5": 4,
-   "4": 3,
    "8": 3,
-   "3": 2,
+   "4": 3,
+   "3": 3,
    "10": 2
   },
   "kCounts": {
    "2": 1,
-   "11": 1,
-   "7": 1,
    "1": 1,
+   "7": 1,
+   "11": 1,
    "6": 1,
    "5": 1,
-   "4": 2,
    "8": 1,
+   "4": 2,
    "3": 1,
    "10": 1
   },
   "rookieCounts": {
    "2": 2,
-   "11": 0,
-   "7": 2,
    "1": 0,
-   "6": 3,
+   "7": 2,
+   "11": 0,
+   "6": 4,
    "5": 1,
-   "4": 0,
    "8": 2,
-   "3": 2,
+   "4": 0,
+   "3": 1,
    "10": 3
   },
   "hurtCounts": {
-   "2": 1,
-   "11": 2,
+   "2": 3,
+   "1": 5,
    "7": 4,
-   "1": 6,
-   "6": 4,
-   "5": 3,
-   "4": 2,
-   "8": 2,
+   "11": 3,
+   "6": 7,
+   "5": 2,
+   "8": 3,
+   "4": 1,
    "3": 2,
    "10": 2
   },
@@ -5373,120 +5466,120 @@
     "pos": "QB",
     "pick": 20,
     "round": 2,
-    "adp": 28.6,
-    "value": -8.6,
-    "proj": 230.9,
+    "adp": 24.5,
+    "value": -4.5,
+    "proj": 203.7,
     "last": 173.1,
     "teamId": 1,
     "teamName": "Pots and Pans"
-   },
-   {
-    "name": "Trevor Lawrence",
-    "pos": "QB",
-    "pick": 28,
-    "round": 3,
-    "adp": 76.3,
-    "value": -48.3,
-    "proj": 210.6,
-    "last": 396.9,
-    "teamId": 4,
-    "teamName": "Coke Drinkers"
-   },
-   {
-    "name": "C.J. Stroud",
-    "pos": "QB",
-    "pick": 150,
-    "round": 15,
-    "adp": 124.3,
-    "value": 25.7,
-    "proj": 207.0,
-    "last": 254.9,
-    "teamId": 2,
-    "teamName": "Soppin Wet"
-   },
-   {
-    "name": "Josh Allen",
-    "pos": "QB",
-    "pick": 4,
-    "round": 1,
-    "adp": 13.1,
-    "value": -9.1,
-    "proj": 206.5,
-    "last": 417.9,
-    "teamId": 8,
-    "teamName": "Big Sham"
-   },
-   {
-    "name": "Ja'Marr Chase",
-    "pos": "WR",
-    "pick": 2,
-    "round": 1,
-    "adp": 4.5,
-    "value": -2.5,
-    "proj": 198.4,
-    "last": 311.6,
-    "teamId": 3,
-    "teamName": "Ball Sniffers"
-   },
-   {
-    "name": "Jayden Daniels",
-    "pos": "QB",
-    "pick": 6,
-    "round": 1,
-    "adp": 59.4,
-    "value": -53.4,
-    "proj": 197.3,
-    "last": 128.8,
-    "teamId": 7,
-    "teamName": "The Slice Masters"
-   },
-   {
-    "name": "Patrick Mahomes",
-    "pos": "QB",
-    "pick": 51,
-    "round": 6,
-    "adp": 91.2,
-    "value": -40.2,
-    "proj": 194.3,
-    "last": 336.2,
-    "teamId": 2,
-    "teamName": "Soppin Wet"
    },
    {
     "name": "Jahmyr Gibbs",
     "pos": "RB",
     "pick": 1,
     "round": 1,
-    "adp": 1.7,
-    "value": -0.7,
-    "proj": 193.2,
+    "adp": 1.6,
+    "value": -0.6,
+    "proj": 180.6,
     "last": 364.9,
     "teamId": 1,
     "teamName": "Pots and Pans"
    },
    {
-    "name": "Kenneth Walker III",
-    "pos": "RB",
-    "pick": 25,
-    "round": 3,
-    "adp": 11.9,
-    "value": 13.1,
-    "proj": 189.0,
-    "last": 191.9,
-    "teamId": 6,
-    "teamName": "Your meat too much"
+    "name": "C.J. Stroud",
+    "pos": "QB",
+    "pick": 150,
+    "round": 15,
+    "adp": 115.7,
+    "value": 34.3,
+    "proj": 179.6,
+    "last": 254.9,
+    "teamId": 2,
+    "teamName": "Soppin Wet"
    },
    {
     "name": "Brock Purdy",
     "pos": "QB",
     "pick": 45,
     "round": 5,
-    "adp": 54.7,
-    "value": -9.7,
-    "proj": 186.5,
+    "adp": 52.5,
+    "value": -7.5,
+    "proj": 175.8,
     "last": 210.7,
     "teamId": 6,
     "teamName": "Your meat too much"
+   },
+   {
+    "name": "Patrick Mahomes",
+    "pos": "QB",
+    "pick": 51,
+    "round": 6,
+    "adp": 71.1,
+    "value": -20.1,
+    "proj": 173.2,
+    "last": 336.2,
+    "teamId": 2,
+    "teamName": "Soppin Wet"
+   },
+   {
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "pick": 28,
+    "round": 3,
+    "adp": 78.6,
+    "value": -50.6,
+    "proj": 172.7,
+    "last": 396.9,
+    "teamId": 4,
+    "teamName": "Coke Drinkers"
+   },
+   {
+    "name": "Jayden Daniels",
+    "pos": "QB",
+    "pick": 6,
+    "round": 1,
+    "adp": 58.5,
+    "value": -52.5,
+    "proj": 170.3,
+    "last": 128.8,
+    "teamId": 7,
+    "teamName": "The Slice Masters"
+   },
+   {
+    "name": "Ja'Marr Chase",
+    "pos": "WR",
+    "pick": 2,
+    "round": 1,
+    "adp": 4.3,
+    "value": -2.3,
+    "proj": 169.6,
+    "last": 311.6,
+    "teamId": 3,
+    "teamName": "Ball Sniffers"
+   },
+   {
+    "name": "Josh Allen",
+    "pos": "QB",
+    "pick": 4,
+    "round": 1,
+    "adp": 14.7,
+    "value": -10.7,
+    "proj": 167.6,
+    "last": 417.9,
+    "teamId": 8,
+    "teamName": "Big Sham"
+   },
+   {
+    "name": "Jared Goff",
+    "pos": "QB",
+    "pick": 50,
+    "round": 5,
+    "adp": 124.5,
+    "value": -74.5,
+    "proj": 153.2,
+    "last": 376.5,
+    "teamId": 2,
+    "teamName": "Soppin Wet"
    }
   ],
   "lastYearTop": [
@@ -5495,9 +5588,9 @@
     "pos": "QB",
     "pick": 32,
     "round": 4,
-    "adp": 131.1,
-    "value": -99.1,
-    "proj": 122.5,
+    "adp": 136.2,
+    "value": -104.2,
+    "proj": 123.2,
     "last": 460.1,
     "teamId": 11,
     "teamName": "She's Jay-len on my Waddle"
@@ -5507,9 +5600,9 @@
     "pos": "QB",
     "pick": 19,
     "round": 2,
-    "adp": 66.9,
-    "value": -47.9,
-    "proj": 56.5,
+    "adp": 99.8,
+    "value": -80.8,
+    "proj": 0.0,
     "last": 429.2,
     "teamId": 3,
     "teamName": "Ball Sniffers"
@@ -5519,9 +5612,9 @@
     "pos": "QB",
     "pick": 4,
     "round": 1,
-    "adp": 13.1,
-    "value": -9.1,
-    "proj": 206.5,
+    "adp": 14.7,
+    "value": -10.7,
+    "proj": 167.6,
     "last": 417.9,
     "teamId": 8,
     "teamName": "Big Sham"
@@ -5531,9 +5624,9 @@
     "pos": "RB",
     "pick": 9,
     "round": 1,
-    "adp": 7.5,
-    "value": 1.5,
-    "proj": 160.4,
+    "adp": 6.7,
+    "value": 2.3,
+    "proj": 137.2,
     "last": 416.6,
     "teamId": 11,
     "teamName": "She's Jay-len on my Waddle"
@@ -5543,9 +5636,9 @@
     "pos": "QB",
     "pick": 28,
     "round": 3,
-    "adp": 76.3,
-    "value": -48.3,
-    "proj": 210.6,
+    "adp": 78.6,
+    "value": -50.6,
+    "proj": 172.7,
     "last": 396.9,
     "teamId": 4,
     "teamName": "Coke Drinkers"
@@ -5555,9 +5648,9 @@
     "pos": "QB",
     "pick": 40,
     "round": 4,
-    "adp": 89.0,
-    "value": -49.0,
-    "proj": 159.9,
+    "adp": 68.6,
+    "value": -28.6,
+    "proj": 133.1,
     "last": 387.7,
     "teamId": 1,
     "teamName": "Pots and Pans"
@@ -5567,9 +5660,9 @@
     "pos": "QB",
     "pick": 48,
     "round": 5,
-    "adp": 84.2,
-    "value": -36.2,
-    "proj": 157.9,
+    "adp": 83.0,
+    "value": -35.0,
+    "proj": 127.0,
     "last": 387.5,
     "teamId": 4,
     "teamName": "Coke Drinkers"
@@ -5579,9 +5672,9 @@
     "pos": "QB",
     "pick": 50,
     "round": 5,
-    "adp": 126.7,
-    "value": -76.7,
-    "proj": 169.2,
+    "adp": 124.5,
+    "value": -74.5,
+    "proj": 153.2,
     "last": 376.5,
     "teamId": 2,
     "teamName": "Soppin Wet"
@@ -5591,8 +5684,8 @@
     "pos": "WR",
     "pick": 8,
     "round": 1,
-    "adp": 24.3,
-    "value": -16.3,
+    "adp": 42.4,
+    "value": -34.4,
     "proj": 0.0,
     "last": 373.0,
     "teamId": 4,
@@ -5603,24 +5696,24 @@
     "pos": "RB",
     "pick": 1,
     "round": 1,
-    "adp": 1.7,
-    "value": -0.7,
-    "proj": 193.2,
+    "adp": 1.6,
+    "value": -0.6,
+    "proj": 180.6,
     "last": 364.9,
     "teamId": 1,
     "teamName": "Pots and Pans"
    }
   ],
-  "avgStart": 1103.9,
-  "currentWeek": 11,
-  "weeksPlayed": 10,
+  "avgStart": 967.7,
+  "currentWeek": 12,
+  "weeksPlayed": 11,
   "topScorerLastWeek": [
    1,
-   199.1
+   162.0
   ],
   "lowScorerLastWeek": [
    4,
-   92.6
+   97.9
   ],
   "topScorerSeason": 2
  },
@@ -6029,41 +6122,41 @@
    "wk": 11,
    "home": 11,
    "away": 10,
-   "hs": 0.0,
-   "as": 0.0,
-   "winner": "UNDECIDED"
+   "hs": 129.7,
+   "as": 113.2,
+   "winner": "HOME"
   },
   {
    "wk": 11,
    "home": 3,
    "away": 6,
-   "hs": 0.0,
-   "as": 0.0,
-   "winner": "UNDECIDED"
+   "hs": 127.8,
+   "as": 130.2,
+   "winner": "AWAY"
   },
   {
    "wk": 11,
    "home": 8,
    "away": 1,
-   "hs": 0.0,
-   "as": 0.0,
-   "winner": "UNDECIDED"
+   "hs": 99.1,
+   "as": 162.0,
+   "winner": "AWAY"
   },
   {
    "wk": 11,
    "home": 4,
    "away": 5,
-   "hs": 0.0,
-   "as": 0.0,
-   "winner": "UNDECIDED"
+   "hs": 97.9,
+   "as": 150.4,
+   "winner": "AWAY"
   },
   {
    "wk": 11,
    "home": 7,
    "away": 2,
-   "hs": 0.0,
-   "as": 0.0,
-   "winner": "UNDECIDED"
+   "hs": 139.2,
+   "as": 154.7,
+   "winner": "AWAY"
   },
   {
    "wk": 12,
